@@ -1,301 +1,348 @@
-<!-- Add heatmap section at the top -->
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Responsive Heatmap</title>
-    <style>
-	.heatmap-section {
-	    margin-bottom: 30px;
-	}
+<style>
+    .heatmap-section {
+        margin: 18px 0 40px;
+    }
 
-	/* Default styles */
-	.heatmap-container {
-	    display: block;
+    .heatmap-container {
+        --heatmap-panel: color-mix(in srgb, var(--entry) 94%, var(--primary) 6%);
+        --heatmap-border: color-mix(in srgb, var(--tertiary) 68%, transparent);
+        --heatmap-muted: var(--secondary);
+        --heatmap-cell-empty: color-mix(in srgb, var(--tertiary) 34%, transparent);
+        --heatmap-cell-1: #b8e4d7;
+        --heatmap-cell-2: #6cc3bf;
+        --heatmap-cell-3: #4e8fd8;
+        --heatmap-cell-4: #8467c7;
+        --heatmap-tooltip-bg: color-mix(in srgb, var(--entry) 96%, var(--primary) 4%);
+        --heatmap-tooltip-shadow: 0 18px 42px rgba(0, 0, 0, 0.14);
+        position: relative;
+        overflow: hidden;
+        padding: 18px 18px 12px;
+        border: 1px solid var(--heatmap-border);
+        border-radius: 8px;
+        background:
+            linear-gradient(135deg, rgba(108, 195, 191, 0.14), transparent 30%),
+            linear-gradient(315deg, rgba(132, 103, 199, 0.12), transparent 28%),
+            var(--heatmap-panel);
+    }
 
-	}
+    [data-theme="dark"] .heatmap-container {
+        --heatmap-cell-empty: color-mix(in srgb, var(--tertiary) 64%, transparent);
+        --heatmap-tooltip-shadow: 0 18px 42px rgba(0, 0, 0, 0.42);
+    }
 
-	/* For mobile phones and iPads */
-	@media only screen and (max-width: 1024px) {
-	    .heatmap-container {
-		display: none;
+    .heatmap-toolbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 14px;
+        margin-bottom: 8px;
+    }
 
-	    }
-	}
+    .heatmap-title {
+        margin: 0;
+        color: var(--primary);
+        font-size: 15px;
+        font-weight: 650;
+        line-height: 1.35;
+    }
 
-        /* Theme-specific color definitions */
-        :root {
-            --heatmap-bg-light: #fff;
-            --heatmap-colors-light-0: #c6e48b;
-            --heatmap-colors-light-1: #7bc96f;
-            --heatmap-colors-light-2: #239a3b;
-            --heatmap-colors-light-3: #196127;
-            --tooltip-bg-light: #fff;
-            --tooltip-textstyle-light: #1c1a1b;
+    .heatmap-meta {
+        margin: 2px 0 0;
+        color: var(--heatmap-muted);
+        font-size: 12px;
+        line-height: 1.3;
+    }
 
-            --heatmap-bg-dark: #585c59;
-            --heatmap-colors-dark-0: #c6e48b;
-            --heatmap-colors-dark-1: #7bc96f;
-            --heatmap-colors-dark-2: #239a3b;
-            --heatmap-colors-dark-3: #196127;
-            
-            --tooltip-bg-dark: #585c59;
-            --tooltip-textstyle-dark: #fff;
+    .heatmap-select {
+        min-width: 96px;
+        padding: 7px 30px 7px 11px;
+        border: 1px solid var(--heatmap-border);
+        border-radius: 8px;
+        color: var(--primary);
+        background-color: var(--entry);
+        font: inherit;
+        font-size: 13px;
+        cursor: pointer;
+    }
+
+    .heatmap-scroll {
+        overflow-x: auto;
+        overflow-y: hidden;
+        padding-bottom: 4px;
+    }
+
+    #heatmap {
+        min-width: 720px;
+        height: 158px;
+    }
+
+    @media only screen and (max-width: 760px) {
+        .heatmap-container {
+            padding: 14px 12px 10px;
         }
-    </style>
-</head>
-<body>
-    <div class="heatmap-container">
+
+        .heatmap-toolbar {
+            align-items: flex-start;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .heatmap-select {
+            width: 100%;
+        }
+
+        #heatmap {
+            min-width: 660px;
+        }
+    }
+</style>
+
+<div class="heatmap-container">
+    <div class="heatmap-toolbar">
         <div>
-            <div style="display: flex; justify-content: center; align-items: center">
-                <p style="margin-right: 15px; margin-bottom: 0; padding: 8px">
-		  {{ i18n "article_activity" }}
-                </p>
-                <select id="yearSelector">
-                    <!-- Years will be dynamically added here -->
-                </select>
-            </div>
-            <div
-                id="heatmap"
-                style="
-                    display: block;
-                    height: 150px;
-                    width: 75%;
-                    padding: 2px;
-                    margin: 0 auto;
-                    text-align: center;
-                "
-            ></div>
+            <p class="heatmap-title">{{ i18n "article_activity" | default "Article activity" }}</p>
+            <p class="heatmap-meta">按发布时间和字数记录写作节奏</p>
         </div>
+        <select id="yearSelector" class="heatmap-select" aria-label="Select archive year"></select>
     </div>
+    <div class="heatmap-scroll">
+        <div id="heatmap"></div>
+    </div>
+</div>
 
-    <script src="https://cdn.jsdelivr.net/npm/echarts@5.3.0/dist/echarts.min.js"></script>
-    <script type="text/javascript">
-        var myChart;
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.3.0/dist/echarts.min.js"></script>
+<script type="text/javascript">
+    var myChart;
 
-        function getCurrentTheme() {
-          return document.documentElement.getAttribute('data-theme') || document.body.classList.contains('dark') ? 'dark' : 'light';
+    function getCurrentTheme() {
+        const theme = document.documentElement.getAttribute('data-theme');
+        if (theme === 'dark' || theme === 'light') {
+            return theme;
+        }
+        return document.body.classList.contains('dark') ? 'dark' : 'light';
+    }
+
+    function getCSSVariableValue(variableName) {
+        return getComputedStyle(document.documentElement).getPropertyValue(variableName).trim();
+    }
+
+    function getScopedCSSVariableValue(variableName) {
+        return getComputedStyle(document.querySelector('.heatmap-container')).getPropertyValue(variableName).trim();
+    }
+
+    function getThemeColors() {
+        return [
+            getScopedCSSVariableValue('--heatmap-cell-1'),
+            getScopedCSSVariableValue('--heatmap-cell-2'),
+            getScopedCSSVariableValue('--heatmap-cell-3'),
+            getScopedCSSVariableValue('--heatmap-cell-4')
+        ];
+    }
+
+    function getThemeBgColor() {
+        return getScopedCSSVariableValue('--heatmap-cell-empty');
+    }
+
+    function getTooltipBgColor() {
+        return getScopedCSSVariableValue('--heatmap-tooltip-bg');
+    }
+
+    function getTextStyleColor() {
+        return getCSSVariableValue('--primary');
+    }
+
+    function initOrUpdateChart() {
+        if (myChart) {
+            myChart.dispose();
         }
 
-        function getThemeColors() {
-            if ('dark' === getCurrentTheme()) {
-                return [
-                    getCSSVariableValue('--heatmap-colors-dark-0'),
-                    getCSSVariableValue('--heatmap-colors-dark-1'),
-                    getCSSVariableValue('--heatmap-colors-dark-2'),
-                    getCSSVariableValue('--heatmap-colors-dark-3')
-                ];
-            } else {
-                return [
-                    getCSSVariableValue('--heatmap-colors-light-0'),
-                    getCSSVariableValue('--heatmap-colors-light-1'),
-                    getCSSVariableValue('--heatmap-colors-light-2'),
-                    getCSSVariableValue('--heatmap-colors-light-3')
-                ];
+        const chartDom = document.getElementById('heatmap');
+        myChart = echarts.init(chartDom, null, { renderer: 'svg' });
+        option.visualMap.inRange.color = getThemeColors();
+        option.calendar.itemStyle.color = getThemeBgColor();
+        option.calendar.itemStyle.borderColor = getCSSVariableValue('--theme');
+        option.tooltip.backgroundColor = getTooltipBgColor();
+        option.tooltip.textStyle.color = getTextStyleColor();
+        option.tooltip.extraCssText = `box-shadow: ${getScopedCSSVariableValue('--heatmap-tooltip-shadow')}; border-radius: 8px; padding: 10px 12px;`;
+        option.calendar.dayLabel.color = getCSSVariableValue('--secondary');
+        option.calendar.monthLabel.color = getCSSVariableValue('--secondary');
+        option.series.itemStyle.borderColor = getCSSVariableValue('--theme');
+        myChart.setOption(option);
+    }
+
+    function populatePostData() {
+        var postsByDate = new Map();
+        var years = new Set();
+        {{ range ((where .Site.RegularPages "Type" "post"))  }}
+            var date = {{ .Date.Format "2006-01-02" }};
+            var year = {{ .Date.Format "2006" }};
+            years.add(year);
+            var postObj = new Map();
+            postObj.set("title", {{ .Title }});
+            postObj.set("link", {{ .RelPermalink }});
+            postObj.set("wordCount", {{ .WordCount }});
+            var wordCount = {{ .WordCount }};
+            var data = postsByDate.get(date);
+            if (data === undefined) {
+                data = new Map();
+                data.set("posts", []);
+                data.set("totalWordCount", 0);
+            }
+            var posts = data.get("posts");
+            posts.push(postObj);
+            var totalWordCount = data.get("totalWordCount");
+            totalWordCount += wordCount;
+            data.set("totalWordCount", totalWordCount);
+            postsByDate.set(date, data);
+        {{- end -}}
+
+        years = Array.from(years).sort().reverse();
+        return [postsByDate, years];
+    }
+
+    function getHeatmapData(year) {
+        var heatmapData = [];
+        for (const [date, data] of postsByDate.entries()) {
+            if (date.startsWith(year)) {
+                heatmapData.push([date, data.get("totalWordCount")]);
             }
         }
+        return heatmapData;
+    }
 
-        function getThemeBgColor(){
-          const currentTheme = getCurrentTheme();
-          return currentTheme === 'dark' 
-                          ? getCSSVariableValue('--heatmap-bg-dark') 
-                          : getCSSVariableValue('--heatmap-bg-light');
-        }
+    function updateHeatmap(year) {
+        option.calendar.range = year;
+        option.series.data = getHeatmapData(year);
+        myChart.setOption(option);
+    }
 
-        function getTooltipBgColor(){
-          const currentTheme = getCurrentTheme();
-          return currentTheme === 'dark' 
-                          ? getCSSVariableValue('--tooltip-bg-dark') 
-                          : getCSSVariableValue('--tooltip-bg-light');
-        }
-
-        function getTextStyleColor() {
-          const currentTheme = getCurrentTheme();
-          return currentTheme === 'dark' 
-                          ? getCSSVariableValue('--tooltip-textstyle-dark') 
-                          : getCSSVariableValue('--tooltip-textstyle-light');
-
-        }
-
-        function getCSSVariableValue(variableName) {
-            return getComputedStyle(document.documentElement)
-                .getPropertyValue(variableName).trim();
-        }
-
-        // Function to initialize or update chart based on theme
-        function initOrUpdateChart() {
-            // Dispose existing chart if it exists
-            if (myChart) {
-                myChart.dispose();
-            }
-
-            // Determine theme
-            const theme = getCurrentTheme();
-            const chartDom = document.getElementById('heatmap');
-            // Initialize chart with appropriate theme
-            myChart = echarts.init(chartDom, theme === 'dark' ? 'dark' : 'light');
-            // Reapply the option with theme-specific colors
-            option.visualMap.inRange.color = getThemeColors();
-            option.calendar.itemStyle.color = getThemeBgColor();
-            option.tooltip.backgroundColor = getTooltipBgColor();
-            option.tooltip.textStyle.color = getTextStyleColor();
-            myChart.setOption(option);
-        }
-
-        function populatePostData() {
-          var postsByDate = new Map();
-          var years = new Set();
-          {{ range ((where .Site.RegularPages "Type" "post"))  }}
-              var date = {{ .Date.Format "2006-01-02" }};
-              var year = {{ .Date.Format "2006" }};
-              years.add(year);
-              var postObj = new Map();
-              postObj.set("title", {{ .Title }});
-              postObj.set("link", {{ .RelPermalink }});
-              postObj.set("wordCount", {{ .WordCount }});
-              var wordCount = {{ .WordCount }};
-              var data = postsByDate.get(date);
-              if (data === undefined) {
-                  data = new Map();
-                  data.set("posts", []);
-                  data.set("totalWordCount", 0);
-              }
-              var posts = data.get("posts");
-              posts.push(postObj);
-              var totalWordCount = data.get("totalWordCount");
-              totalWordCount += wordCount;
-              data.set("totalWordCount", totalWordCount);
-              postsByDate.set(date, data);
-	    {{- end -}}
-
-          years = Array.from(years).sort().reverse();
-          return [postsByDate, years];
-        }
-
-        function getHeatmapData(year) {
-            var heatmapData = [];
-            for (const [date, data] of postsByDate.entries()) {
-                if (date.startsWith(year)) {
-                    heatmapData.push([date, data.get("totalWordCount")]);
-                }
-            }
-            return heatmapData;
-        }
-
-        function updateHeatmap(year) {
-            option.calendar.range = year;
-            option.series.data = getHeatmapData(year);
-            myChart.setOption(option);
-        }
-
-        function renderYearSelector(years){
-          // Populate year selector
-          var yearSelector = document.getElementById('yearSelector');
-          years.forEach(year => {
-              var option = document.createElement('option');
-              option.value = year;
-              option.text = year;
-              yearSelector.appendChild(option);
-          });
-
-          yearSelector.addEventListener('change', function() {
-              updateHeatmap(this.value);
-          });
-        }
-
-
-        // Watch for theme changes
-        const observer = new MutationObserver((mutations) => {
-            mutations.forEach((mutation) => {
-                if (mutation.type === 'attributes' && mutation.attributeName === 'class') {
-                    initOrUpdateChart();
-                }
-            });
+    function renderYearSelector(years) {
+        var yearSelector = document.getElementById('yearSelector');
+        years.forEach(year => {
+            var option = document.createElement('option');
+            option.value = year;
+            option.text = year;
+            yearSelector.appendChild(option);
         });
 
-        // Start observing the body element for class changes
-        observer.observe(document.body, { 
-            attributes: true, 
-            attributeFilter: ['class'] 
+        yearSelector.addEventListener('change', function() {
+            updateHeatmap(this.value);
         });
+    }
 
-        var option;
-        const [postsByDate, years] = populatePostData();
-        const latestYear = years && years.length > 0 ? years[0]: new Date().getFullYear();
+    const observer = new MutationObserver((mutations) => {
+        mutations.forEach((mutation) => {
+            if (mutation.type === 'attributes') {
+                initOrUpdateChart();
+            }
+        });
+    });
 
-        option = {
-            title: { show: false },
-            legend: { show: false },
-            visualMap: {
+    observer.observe(document.documentElement, {
+        attributes: true,
+        attributeFilter: ['data-theme']
+    });
+    observer.observe(document.body, {
+        attributes: true,
+        attributeFilter: ['class']
+    });
+
+    var option;
+    const [postsByDate, years] = populatePostData();
+    const latestYear = years && years.length > 0 ? years[0] : String(new Date().getFullYear());
+
+    option = {
+        animationDuration: 450,
+        title: { show: false },
+        legend: { show: false },
+        visualMap: {
+            show: false,
+            min: 0,
+            max: 10000,
+            type: 'piecewise',
+            splitNumber: 4,
+            inRange: {
+                color: getThemeColors(),
+            },
+        },
+        calendar: {
+            top: 22,
+            left: 38,
+            right: 20,
+            bottom: 10,
+            cellSize: ['auto', 14],
+            range: latestYear,
+            itemStyle: {
+                color: getThemeBgColor(),
+                borderWidth: 3,
+                borderColor: getCSSVariableValue('--theme'),
+                borderRadius: 3,
+            },
+            yearLabel: { show: false },
+            dayLabel: {
+                firstDay: 1,
+                margin: 8,
+                color: getCSSVariableValue('--secondary'),
+                fontSize: 11,
+                nameMap: "{{.Lang}}"
+            },
+            monthLabel: {
+                margin: 10,
+                color: getCSSVariableValue('--secondary'),
+                fontSize: 11,
+                nameMap: "{{.Lang}}"
+            },
+            splitLine: {
                 show: false,
-                min: 0,
-                max: 10000,
-                type: 'piecewise',
-                showLabel: false,
-                orient: 'horizontal',
-                left: 'center',
-                top: 0,
-                itemGap: 10,
-                inRange: {
-                    color: getThemeColors(),
-                },
             },
-            calendar: {
-                top: 30,
-                left: 30,
-                right: 30,
-                cellSize: ['auto', 'auto'],
-                range: years[0],
-                itemStyle: {
-                    color: getThemeBgColor(),
-                    borderWidth: 0.5,
-                    borderColor: '#eee',
-                },
-                yearLabel: { show: false },
-                dayLabel: {
-                    firstDay: 1,
-                    nameMap: "{{.Lang}}"
-                },
-                monthLabel: {
-                    nameMap: "{{.Lang}}"
-                },
-                splitLine: {
-                    show: false,
-                },
+        },
+        tooltip: {
+            hideDelay: 300,
+            enterable: true,
+            borderWidth: 0,
+            extraCssText: `box-shadow: ${getScopedCSSVariableValue('--heatmap-tooltip-shadow')}; border-radius: 8px; padding: 10px 12px;`,
+            textStyle: {
+                color: getTextStyleColor(),
+                fontSize: 12,
+                lineHeight: 18,
             },
-            tooltip: {
-                hideDelay: 1000,
-                enterable: true,
-                textStyle: {
-                  color: getTextStyleColor(),
-                },
-                backgroundColor: getTooltipBgColor(),
-                formatter: function (params) {
-                    const thousandWordsText = {{ i18n "thousand_words" }};
-                    const date = params.data[0];
-                    const posts = postsByDate.get(date).get("posts");
-                    var content = `${date}`;
-                    for (const [i, post] of posts.entries()) {
-                        content += "<br>";
-                        var link = post.get("link");
-                        var title = post.get("title");
-                        const thousandWords = (post.get("wordCount")/1000.0).toFixed(1);
-                        content += `<a href="${link}" target="_blank">${title} | ${thousandWords}${thousandWordsText}</a>`
-                    }
-                    return content;
+            backgroundColor: getTooltipBgColor(),
+            formatter: function (params) {
+                const thousandWordsText = {{ i18n "thousand_words" | default "k words" | jsonify }};
+                const date = params.data[0];
+                const posts = postsByDate.get(date).get("posts");
+                var content = `<strong>${date}</strong>`;
+                for (const [i, post] of posts.entries()) {
+                    var link = post.get("link");
+                    var title = post.get("title");
+                    const thousandWords = (post.get("wordCount") / 1000.0).toFixed(1);
+                    content += `<br><a href="${link}" target="_blank">${title} · ${thousandWords}${thousandWordsText}</a>`;
                 }
-            },
-            series: {
-                type: 'heatmap',
-                coordinateSystem: 'calendar',
-                calendarIndex: 0,
-                data: getHeatmapData(latestYear)
+                return content;
             }
-        };
+        },
+        series: {
+            type: 'heatmap',
+            coordinateSystem: 'calendar',
+            calendarIndex: 0,
+            data: getHeatmapData(latestYear),
+            itemStyle: {
+                borderWidth: 3,
+                borderColor: getCSSVariableValue('--theme'),
+                borderRadius: 3,
+            },
+            emphasis: {
+                itemStyle: {
+                    borderColor: getCSSVariableValue('--primary'),
+                    borderWidth: 1,
+                    shadowBlur: 8,
+                    shadowColor: 'rgba(0, 0, 0, 0.18)',
+                }
+            }
+        }
+    };
 
-        renderYearSelector(years);
-
-        // Initial chart initialization
-        initOrUpdateChart();
-    </script>
-</body>
-</html>
+    renderYearSelector(years);
+    initOrUpdateChart();
+    window.addEventListener('resize', () => myChart && myChart.resize());
+</script>

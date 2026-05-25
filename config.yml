@@ -141,7 +141,7 @@ languages:
     menu:
       main:
         - name: Weekly
-          url: /series/weekly-report/
+          url: /series/
           weight: 10
         - name: Archive
           url: /archives
@@ -153,7 +153,7 @@ languages:
           url: https://running.lyberti.xyz/
           weight: 35
         - name: Podcast
-          url: /podcast
+          url: https://feed.xyzfm.space/d97gugp78h73
           weight: 40
         - name: Tag
           url: /tags
@@ -191,7 +191,7 @@ languages:
           url: https://running.lyberti.xyz/
           weight: 35
         - name: 播客
-          url: /podcast
+          url: https://feed.xyzfm.space/d97gugp78h73
           weight: 40
         - name: 标签
           url: /tags

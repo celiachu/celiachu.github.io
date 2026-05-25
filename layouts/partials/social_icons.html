@@ -1,0 +1,12 @@
+<div class="social-icons" {{ with .align}}align="{{.}}" {{- end }}>
+    {{- range site.Params.socialIcons }}
+    {{- $url := trim .url " " }}
+    {{- $hasScheme := gt (len (findRE "^[a-zA-Z][a-zA-Z0-9+.-]*:" $url)) 0 }}
+    {{- $isAnchor := strings.HasPrefix $url "#" }}
+    {{- $href := cond (or $hasScheme $isAnchor) ($url | safeURL) ($url | absLangURL) }}
+    <a href="{{ $href }}" target="_blank" rel="noopener noreferrer me"
+        title="{{ (.title | default .name) | title }}">
+        {{ partial "svg.html" . }}
+    </a>
+    {{- end }}
+</div>

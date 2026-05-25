@@ -4,7 +4,11 @@
 </section>
 <script type="text/javascript">
 function getCurrentTheme() {
-  return document.documentElement.getAttribute('data-theme') || document.body.classList.contains('dark') ? 'dark' : 'light';
+  const theme = document.documentElement.getAttribute('data-theme');
+  if (theme === 'dark' || theme === 'light') {
+    return theme;
+  }
+  return document.body.classList.contains('dark') ? 'dark' : 'light';
 }
 
 function setGiscusTheme(darkMode=false) {
@@ -53,7 +57,7 @@ loadComment(currentTheme === 'dark');
 // Watch for theme changes
 const themeObserver = new MutationObserver((mutations) => {
     mutations.forEach((mutation) => {
-        if (mutation.type === 'attributes' && mutation.attributeName === 'class') {
+        if (mutation.type === 'attributes') {
           const newTheme = getCurrentTheme();
           if (newTheme !== currentTheme) {
             currentTheme = newTheme;
@@ -63,7 +67,11 @@ const themeObserver = new MutationObserver((mutations) => {
     });
 });
 
-// Start observing the body element for class changes
+themeObserver.observe(document.documentElement, { 
+    attributes: true, 
+    attributeFilter: ['data-theme'] 
+});
+
 themeObserver.observe(document.body, { 
     attributes: true, 
     attributeFilter: ['class'] 

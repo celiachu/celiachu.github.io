@@ -96,9 +96,13 @@
                 </button>
                 {{- end }}
 
-                {{- $lang := .Lang}}
-                {{- $separator := or $label_text (not site.Params.disableThemeToggle)}}
-                {{- with site.Home.Translations }}
+                {{- $lang := .Lang }}
+                {{- $separator := or $label_text (not site.Params.disableThemeToggle) }}
+                {{- $translations := .Translations }}
+                {{- if not $translations }}
+                    {{- $translations = site.Home.Translations }}
+                {{- end }}
+                {{- with $translations }}
                 <ul class="lang-switch">
                     {{- if $separator }}<li>|</li>{{ end }}
                     {{- range . -}}
