@@ -1,72 +1,76 @@
+
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://celiachu.github.io/categories/</loc>
-    <lastmod>2026-03-19T15:11:02+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://celiachu.github.io/en/categories/"
-                />
+    <lastmod>2026-05-31T16:41:57+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh"
                 href="https://celiachu.github.io/categories/"
                 />
-  </url><url>
-    <loc>https://celiachu.github.io/post/2026/weekly_28/</loc>
-    <lastmod>2026-03-19T15:11:02+08:00</lastmod>
-  </url><url>
-    <loc>https://celiachu.github.io/</loc>
-    <lastmod>2026-03-19T15:11:02+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://celiachu.github.io/en/"
+                href="https://celiachu.github.io/en/categories/"
                 />
+  </url><url>
+    <loc>https://celiachu.github.io/post/2026/weekly_29/</loc>
+    <lastmod>2026-05-31T16:41:57+08:00</lastmod>
+  </url><url>
+    <loc>https://celiachu.github.io/</loc>
+    <lastmod>2026-05-31T16:41:57+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh"
                 href="https://celiachu.github.io/"
                 />
-  </url><url>
-    <loc>https://celiachu.github.io/post/</loc>
-    <lastmod>2026-03-19T15:11:02+08:00</lastmod>
-  </url><url>
-    <loc>https://celiachu.github.io/series/</loc>
-    <lastmod>2026-03-19T15:11:02+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://celiachu.github.io/en/series/"
+                href="https://celiachu.github.io/en/"
                 />
+  </url><url>
+    <loc>https://celiachu.github.io/post/</loc>
+    <lastmod>2026-05-31T16:41:57+08:00</lastmod>
+  </url><url>
+    <loc>https://celiachu.github.io/series/</loc>
+    <lastmod>2026-05-31T16:41:57+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh"
                 href="https://celiachu.github.io/series/"
                 />
-  </url><url>
-    <loc>https://celiachu.github.io/tags/</loc>
-    <lastmod>2026-03-19T15:11:02+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://celiachu.github.io/en/tags/"
+                href="https://celiachu.github.io/en/series/"
                 />
+  </url><url>
+    <loc>https://celiachu.github.io/tags/</loc>
+    <lastmod>2026-05-31T16:41:57+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh"
                 href="https://celiachu.github.io/tags/"
                 />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://celiachu.github.io/en/tags/"
+                />
   </url><url>
     <loc>https://celiachu.github.io/tags/weekly/</loc>
-    <lastmod>2026-03-19T15:11:02+08:00</lastmod>
+    <lastmod>2026-05-31T16:41:57+08:00</lastmod>
   </url><url>
     <loc>https://celiachu.github.io/series/weekly-report/</loc>
-    <lastmod>2026-03-19T15:11:02+08:00</lastmod>
+    <lastmod>2026-05-31T16:41:57+08:00</lastmod>
   </url><url>
     <loc>https://celiachu.github.io/categories/%E5%91%A8%E6%8A%A5/</loc>
+    <lastmod>2026-05-31T16:41:57+08:00</lastmod>
+  </url><url>
+    <loc>https://celiachu.github.io/post/2026/weekly_28/</loc>
     <lastmod>2026-03-19T15:11:02+08:00</lastmod>
   </url><url>
     <loc>https://celiachu.github.io/post/2026/weekly_27/</loc>
@@ -145,13 +149,13 @@
     <lastmod>2025-01-03T11:20:00+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="https://celiachu.github.io/en/guestbook/"
+                hreflang="zh"
+                href="https://celiachu.github.io/guestbook/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="zh"
-                href="https://celiachu.github.io/guestbook/"
+                hreflang="en"
+                href="https://celiachu.github.io/en/guestbook/"
                 />
   </url><url>
     <loc>https://celiachu.github.io/post/2024/celiachu_weekly_9/</loc>
@@ -220,25 +224,25 @@
     <loc>https://celiachu.github.io/archives/</loc>
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="https://celiachu.github.io/en/archives/"
+                hreflang="zh"
+                href="https://celiachu.github.io/archives/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="zh"
-                href="https://celiachu.github.io/archives/"
+                hreflang="en"
+                href="https://celiachu.github.io/en/archives/"
                 />
   </url><url>
     <loc>https://celiachu.github.io/art/</loc>
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="https://celiachu.github.io/en/art/"
+                hreflang="zh"
+                href="https://celiachu.github.io/art/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="zh"
-                href="https://celiachu.github.io/art/"
+                hreflang="en"
+                href="https://celiachu.github.io/en/art/"
                 />
   </url><url>
     <loc>https://celiachu.github.io/weekly/</loc>
@@ -246,13 +250,13 @@
     <loc>https://celiachu.github.io/search/</loc>
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="https://celiachu.github.io/en/search/"
+                hreflang="zh"
+                href="https://celiachu.github.io/search/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="zh"
-                href="https://celiachu.github.io/search/"
+                hreflang="en"
+                href="https://celiachu.github.io/en/search/"
                 />
   </url>
 </urlset>

@@ -4,7 +4,7 @@
     <title>Blog on LybertiLife</title>
     <link>https://celiachu.github.io/series/blog/</link>
     <description>Recent content in Blog on LybertiLife</description>
-    <generator>Hugo -- 0.161.1</generator>
+    <generator>Hugo -- 0.162.1</generator>
     <language>zh</language>
     <copyright>2025 Lyberti</copyright>
     <lastBuildDate>Wed, 16 Jul 2025 19:33:26 +0800</lastBuildDate>
@@ -152,25 +152,25 @@
 <h2 id="错误处理机制">错误处理机制</h2>
 <p>框架区分两种错误：</p>
 <table>
-  <thead>
-      <tr>
-          <th>分类</th>
-          <th>说明</th>
-          <th>示例</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td><code>fail</code></td>
-          <td>断言失败</td>
-          <td><code>assert(false)</code></td>
-      </tr>
-      <tr>
-          <td><code>error</code></td>
-          <td>异常中断</td>
-          <td><code>throw new Error()</code></td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th>分类</th>
+					<th>说明</th>
+					<th>示例</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><code>fail</code></td>
+					<td>断言失败</td>
+					<td><code>assert(false)</code></td>
+			</tr>
+			<tr>
+					<td><code>error</code></td>
+					<td>异常中断</td>
+					<td><code>throw new Error()</code></td>
+			</tr>
+	</tbody>
 </table>
 <blockquote>
 <p>runHooks 方法未处理异常，异常将由 <code>runSuite()</code> 中的 try&hellip;catch 捕获。</p>
