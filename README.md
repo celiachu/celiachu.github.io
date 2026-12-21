@@ -1,6 +1,6 @@
 # LybertiLife
 
-个人博客：[celiachu.github.io](https://celiachu.github.io)。使用 Hugo 和固定提交的 PaperMod 主题构建；文章、页面与翻译都保存在本仓库的 Markdown 文件中，不需要 Node.js 或 `package.json`。
+个人博客：[blog.lyberti.xyz](https://blog.lyberti.xyz)（`celiachu.github.io` 会 301 跳转到该域名）。使用 Hugo 和固定提交的 PaperMod 主题构建；文章、页面与翻译都保存在本仓库的 Markdown 文件中，不需要 Node.js 或 `package.json`。
 
 ## 本地运行
 

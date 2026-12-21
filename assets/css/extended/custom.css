@@ -134,7 +134,11 @@ a:focus-visible, button:focus-visible, select:focus-visible {
 .entry-content { margin: 12px 0; font-size: 14px; }
 .entry-footer, .post-meta { color: var(--secondary); }
 .post-single .post-title { font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1.2; }
-.post-content { line-height: 1.9; }
+.post-content {
+  font-family: "Noto Serif SC", "Songti SC", "STSong", "SimSun", Georgia, serif;
+  font-size: 17px;
+  line-height: 1.9;
+}
 .post-content a { color: var(--accent); box-shadow: 0 1px 0 var(--accent); }
 .post-content blockquote { border-color: var(--accent); background: var(--accent-soft); }
 .post-content img { border-radius: 6px; }
