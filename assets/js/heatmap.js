@@ -32,19 +32,17 @@
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
   })[char]);
 
+  const maxWords = Math.max(...[...totals.values()].map(day => day.words), 1);
+  const cellColor = words => {
+    const level = words < maxWords * 0.25 ? 1
+      : words < maxWords * 0.5 ? 2
+      : words < maxWords * 0.75 ? 3 : 4;
+    return css(`--heatmap-cell-${level}`, panel);
+  };
+
   function options(year) {
     return {
       animationDuration: 450,
-      visualMap: {
-        show: false,
-        min: 0,
-        max: 10000,
-        type: 'piecewise',
-        splitNumber: 4,
-        inRange: {
-          color: [1, 2, 3, 4].map(level => css(`--heatmap-cell-${level}`, panel))
-        }
-      },
       calendar: {
         top: 22,
         left: 38,
@@ -59,8 +57,8 @@
           borderRadius: 3
         },
         yearLabel: { show: false },
-        dayLabel: { firstDay: 1, margin: 8, color: css('--secondary'), fontSize: 11, nameMap: chartNode.dataset.lang },
-        monthLabel: { margin: 10, color: css('--secondary'), fontSize: 11, nameMap: chartNode.dataset.lang },
+        dayLabel: { firstDay: 1, margin: 8, color: css('--secondary'), fontSize: 11, nameMap: chartNode.dataset.lang === 'zh' ? 'ZH' : 'EN' },
+        monthLabel: { margin: 10, color: css('--secondary'), fontSize: 11, nameMap: chartNode.dataset.lang === 'zh' ? 'ZH' : 'EN' },
         splitLine: { show: false }
       },
       tooltip: {
@@ -85,7 +83,10 @@
         coordinateSystem: 'calendar',
         data: [...totals.entries()]
           .filter(([date]) => date.startsWith(year))
-          .map(([date, day]) => [date, day.words]),
+          .map(([date, day]) => ({
+            value: [date, day.words],
+            itemStyle: { color: cellColor(day.words) }
+          })),
         itemStyle: { borderWidth: 3, borderColor: css('--theme'), borderRadius: 3 },
         emphasis: { itemStyle: { borderColor: css('--primary'), borderWidth: 1 } }
       }

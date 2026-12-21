@@ -23,6 +23,7 @@
       data-empty="{{ i18n "no_articles" }}"></div>
   </div>
 </div>
-<script defer src="https://cdn.jsdelivr.net/npm/echarts@5.3.0/dist/echarts.min.js"></script>
+{{- $echarts := resources.Get "js/echarts.min.js" | fingerprint }}
+<script defer src="{{ $echarts.RelPermalink }}"></script>
 {{- $heatmapJS := resources.Get "js/heatmap.js" | resources.Minify | fingerprint }}
 <script defer src="{{ $heatmapJS.RelPermalink }}" integrity="{{ $heatmapJS.Data.Integrity }}" crossorigin="anonymous"></script>
