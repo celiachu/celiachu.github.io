@@ -15,3 +15,93 @@
 .social-icons {
     margin-top: 14px !important;
 }
+
+/* 文章正文：中文衬线，适合长文阅读 */
+.post-content {
+    font-family: "Noto Serif SC", "Songti SC", "STSong", "SimSun", Georgia, serif;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+/* 归档页：精选文章与标签 */
+.highlighted-posts {
+    margin-bottom: 32px;
+}
+
+.archive-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 6px;
+}
+
+.archive-tag {
+    color: var(--secondary);
+    font-size: 12px;
+}
+
+.archive-tag:hover {
+    color: var(--primary);
+}
+
+/* 系列页 */
+.series-header .eyebrow {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--secondary);
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.series-header p {
+    color: var(--secondary);
+}
+
+.series-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.series-list li {
+    border-bottom: 1px solid var(--border);
+}
+
+.series-list li > a {
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    padding: 14px 4px;
+    color: var(--content);
+}
+
+.series-list li > a:hover {
+    color: var(--primary);
+}
+
+.series-number {
+    flex-shrink: 0;
+    min-width: 2.5em;
+    color: var(--secondary);
+    font-size: 13px;
+}
+
+.series-entry-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.series-entry-content strong {
+    font-weight: 600;
+}
+
+.series-entry-content small {
+    color: var(--secondary);
+    font-size: 12px;
+}
+
+.series-arrow {
+    margin-left: auto;
+    color: var(--tertiary);
+}

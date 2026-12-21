@@ -1,0 +1,28 @@
+{{- $entries := slice }}
+{{- range .Pages }}
+  {{- $entries = $entries | append (dict
+    "date" (.Date.Format "2006-01-02")
+    "title" .Title
+    "url" .RelPermalink
+    "wordCount" .WordCount
+  ) }}
+{{- end }}
+<div class="heatmap-container">
+  <div class="heatmap-toolbar">
+    <div>
+      <p class="heatmap-title">{{ i18n "article_activity" }}</p>
+      <p class="heatmap-meta">{{ i18n "heatmap_description" }}</p>
+    </div>
+    <select id="yearSelector" class="heatmap-select" aria-label="{{ i18n "select_year" }}"></select>
+  </div>
+  <div class="heatmap-scroll">
+    <div id="heatmap"
+      data-posts="{{ $entries | jsonify }}"
+      data-lang="{{ .Page.Lang }}"
+      data-word-label="{{ i18n "thousand_words" }}"
+      data-empty="{{ i18n "no_articles" }}"></div>
+  </div>
+</div>
+<script defer src="https://cdn.jsdelivr.net/npm/echarts@5.3.0/dist/echarts.min.js"></script>
+{{- $heatmapJS := resources.Get "js/heatmap.js" | resources.Minify | fingerprint }}
+<script defer src="{{ $heatmapJS.RelPermalink }}" integrity="{{ $heatmapJS.Data.Integrity }}" crossorigin="anonymous"></script>
