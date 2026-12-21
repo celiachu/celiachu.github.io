@@ -26,25 +26,24 @@
   {{- end }}
 </header>
 
-<div class="heatmap-section">
-    {{ partial "heatmap.html" .}}
-</div>
-
 {{/* Get all pages */}}
 {{- $pages := where site.RegularPages "Type" "in" site.Params.mainSections }}
 {{- if site.Params.ShowAllPagesInArchive }}
 {{- $pages = site.RegularPages }}
 {{- end }}
 
-{{/* Get highlighted posts */}}
-{{- $highlightedPosts := where $pages "Params.highlighted" true }}
+<div class="heatmap-section">
+  {{ partial "heatmap.html" (dict "Page" . "Pages" $pages) }}
+</div>
+
+{{/* Show the latest featured posts before the chronological archive. */}}
+{{- $highlightedPosts := first 3 ((where $pages "Params.featured" true).ByDate.Reverse) }}
+{{- if site.Params.ShowFeaturedInArchive }}
 {{- if gt (len $highlightedPosts) 0 }}
 <div class="highlighted-posts">
   <div class="archive-month">
-    <h3 class="archive-month-header" id="">
-      <a class="archive-header-link" href="">
-        {{ i18n "highlighted_posts" }}
-      </a>
+    <h3 class="archive-month-header">
+      <span class="archive-header-link">{{ i18n "featured_posts" }}</span>
       <sup class="archive-count">&nbsp;{{ len $highlightedPosts }}</sup>
     </h3>
     <div class="archive-posts highlighted">
@@ -70,6 +69,7 @@
     </div>
   </div>
 </div>
+{{- end }}
 {{- end }}
 
 {{/* Regular archive listing */}}

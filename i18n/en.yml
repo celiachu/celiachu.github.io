@@ -2,3 +2,21 @@
   translation: "Article activity"
 - id: thousand_words
   translation: "k words"
+- id: heatmap_description
+  translation: "Writing activity by publication date and word count"
+- id: select_year
+  translation: "Select archive year"
+- id: no_articles
+  translation: "No articles yet"
+- id: featured_posts
+  translation: "Selected writing"
+- id: selected_writing
+  translation: "EDITOR'S PICKS"
+- id: read_article
+  translation: "Read article"
+- id: home_kicker
+  translation: "Writing · Software · Life"
+- id: series_label
+  translation: "Writing series"
+- id: series_description
+  translation: "Read the series in its original order."

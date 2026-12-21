@@ -2,3 +2,21 @@
   translation: "文章活力"
 - id: thousand_words
   translation: "千字"
+- id: heatmap_description
+  translation: "按发布时间和字数记录写作节奏"
+- id: select_year
+  translation: "选择归档年份"
+- id: no_articles
+  translation: "暂无文章"
+- id: featured_posts
+  translation: "精选文章"
+- id: selected_writing
+  translation: "EDITOR'S PICKS"
+- id: read_article
+  translation: "阅读全文"
+- id: home_kicker
+  translation: "写作 · 技术 · 生活"
+- id: series_label
+  translation: "写作系列"
+- id: series_description
+  translation: "按期数依次阅读，沿着时间线回看这些记录。"
