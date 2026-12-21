@@ -1,6 +1,6 @@
 ---
 
-{{- $num := int (replace .File.ContentBaseName "weekly_" "") -}}
+{{ $num := int (replace .File.ContentBaseName "weekly_" "") }}
 title: "LifeWeekly #{{$num}} - {{ dateFormat "2006" .Date }}年第 n 周周报"
 date: {{ .Date }}
 draft: true
