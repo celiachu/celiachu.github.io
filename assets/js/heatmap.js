@@ -1,104 +1,103 @@
 (() => {
-  const chartNode = document.getElementById('heatmap');
+  const root = document.getElementById('heatmap');
   const selector = document.getElementById('yearSelector');
-  const panel = document.querySelector('.heatmap-container');
-  if (!chartNode || !selector || !panel || !window.echarts) return;
+  if (!root || !selector) return;
 
-  const posts = JSON.parse(chartNode.dataset.posts || '[]');
+  const posts = JSON.parse(root.dataset.posts || '[]');
   if (!posts.length) {
-    chartNode.textContent = chartNode.dataset.empty || 'No articles yet.';
-    chartNode.style.height = 'auto';
+    root.textContent = root.dataset.empty || 'No articles yet.';
     return;
   }
 
-  const totals = new Map();
+  const byDay = new Map();
   const years = new Set();
   for (const post of posts) {
     years.add(post.date.slice(0, 4));
-    const day = totals.get(post.date) || { words: 0, posts: [] };
-    day.words += post.wordCount;
-    day.posts.push(post);
-    totals.set(post.date, day);
+    const day = byDay.get(post.date) || [];
+    day.push(post);
+    byDay.set(post.date, day);
   }
-
   for (const year of [...years].sort().reverse()) {
     selector.add(new Option(year, year));
   }
 
-  const chart = echarts.init(chartNode, null, { renderer: 'svg' });
-  const css = (name, node = document.documentElement) =>
-    getComputedStyle(node).getPropertyValue(name).trim();
-  const escapeHtml = value => String(value).replace(/[&<>"']/g, char => ({
-    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
-  })[char]);
+  const isZh = root.dataset.lang === 'zh';
+  const monthNames = isZh
+    ? ['1月', '2月', '3月', '4月', '5月', '6月', '7月', '8月', '9月', '10月', '11月', '12月']
+    : ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  const dowLabels = isZh ? ['', '一', '', '三', '', '五', ''] : ['', 'Mon', '', 'Wed', '', 'Fri', ''];
+  const pad = n => String(n).padStart(2, '0');
+  const fmtDate = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
 
-  const maxWords = Math.max(...[...totals.values()].map(day => day.words), 1);
-  const cellColor = words => {
-    const level = words < maxWords * 0.25 ? 1
+  function render(year) {
+    const days = [...byDay.entries()]
+      .filter(([date]) => date.startsWith(year))
+      .map(([date, list]) => ({
+        date,
+        words: list.reduce((sum, p) => sum + p.wordCount, 0),
+        titles: list.map(p => p.title).join(' / ')
+      }));
+    const maxWords = Math.max(...days.map(d => d.words), 1);
+    const levelOf = words =>
+      words < maxWords * 0.25 ? 1
       : words < maxWords * 0.5 ? 2
       : words < maxWords * 0.75 ? 3 : 4;
-    return css(`--heatmap-cell-${level}`, panel);
-  };
 
-  function options(year) {
-    return {
-      animationDuration: 450,
-      calendar: {
-        top: 22,
-        left: 38,
-        right: 20,
-        bottom: 10,
-        cellSize: ['auto', 14],
-        range: year,
-        itemStyle: {
-          color: css('--heatmap-cell-empty', panel),
-          borderWidth: 3,
-          borderColor: css('--theme'),
-          borderRadius: 3
-        },
-        yearLabel: { show: false },
-        dayLabel: { firstDay: 1, margin: 8, color: css('--secondary'), fontSize: 11, nameMap: chartNode.dataset.lang === 'zh' ? 'ZH' : 'EN' },
-        monthLabel: { margin: 10, color: css('--secondary'), fontSize: 11, nameMap: chartNode.dataset.lang === 'zh' ? 'ZH' : 'EN' },
-        splitLine: { show: false }
-      },
-      tooltip: {
-        hideDelay: 300,
-        enterable: true,
-        borderWidth: 0,
-        backgroundColor: css('--heatmap-tooltip-bg', panel),
-        textStyle: { color: css('--primary'), fontSize: 12, lineHeight: 18 },
-        extraCssText: `box-shadow: ${css('--heatmap-tooltip-shadow', panel)}; border-radius: 8px; padding: 10px 12px;`,
-        formatter: ({ data }) => {
-          const [date] = data;
-          const day = totals.get(date);
-          const entries = day.posts.map(post => {
-            const words = (post.wordCount / 1000).toFixed(1);
-            return `<br><a href="${escapeHtml(post.url)}">${escapeHtml(post.title)} · ${words} ${escapeHtml(chartNode.dataset.wordLabel)}</a>`;
-          }).join('');
-          return `<strong>${escapeHtml(date)}</strong>${entries}`;
-        }
-      },
-      series: {
-        type: 'heatmap',
-        coordinateSystem: 'calendar',
-        data: [...totals.entries()]
-          .filter(([date]) => date.startsWith(year))
-          .map(([date, day]) => ({
-            value: [date, day.words],
-            itemStyle: { color: cellColor(day.words) }
-          })),
-        itemStyle: { borderWidth: 3, borderColor: css('--theme'), borderRadius: 3 },
-        emphasis: { itemStyle: { borderColor: css('--primary'), borderWidth: 1 } }
+    // 周一起始的第一列，对齐到 1 月 1 日之前的最近周一
+    const jan1 = new Date(Number(year), 0, 1);
+    const start = new Date(jan1);
+    start.setDate(jan1.getDate() - ((jan1.getDay() + 6) % 7));
+    const dec31 = new Date(Number(year), 11, 31);
+
+    const byDate = new Map(days.map(d => [d.date, d]));
+    const weeks = [];
+    const cursor = new Date(start);
+    while (cursor <= dec31 || weeks.length === 0 || weeks[weeks.length - 1].length < 7) {
+      const col = [];
+      for (let i = 0; i < 7 && cursor <= dec31; i++, cursor.setDate(cursor.getDate() + 1)) {
+        col.push(new Date(cursor));
       }
-    };
+      if (col.length) weeks.push(col);
+      if (cursor > dec31) break;
+    }
+
+    const esc = value => String(value).replace(/[&<>"']/g, c => ({
+      '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+    }[c]));
+
+    let monthsHtml = '';
+    let lastMonth = -1;
+    weeks.forEach((col) => {
+      const month = col[0].getMonth();
+      monthsHtml += `<span>${month !== lastMonth ? monthNames[month] : ''}</span>`;
+      lastMonth = month;
+    });
+
+    let gridHtml = '';
+    weeks.forEach((col) => {
+      for (const day of col) {
+        const key = fmtDate(day);
+        const entry = byDate.get(key);
+        if (!entry) {
+          gridHtml += '<span class="gh-cell" title=""></span>';
+          continue;
+        }
+        const words = (entry.words / 1000).toFixed(1);
+        const title = `${key} · ${words} ${root.dataset.wordLabel}\n${entry.titles}`;
+        gridHtml += `<span class="gh-cell l${levelOf(entry.words)}" title="${esc(title)}"></span>`;
+      }
+    });
+
+    root.innerHTML = `
+      <div class="gh-wrap">
+        <div class="gh-dow">${dowLabels.map(l => `<span>${l}</span>`).join('')}</div>
+        <div class="gh-main">
+          <div class="gh-months">${monthsHtml}</div>
+          <div class="gh-grid">${gridHtml}</div>
+        </div>
+      </div>`;
   }
 
-  const redraw = () => chart.setOption(options(selector.value), true);
-  selector.addEventListener('change', redraw);
-  new MutationObserver(redraw).observe(document.documentElement, {
-    attributes: true,
-    attributeFilter: ['data-theme']
-  });
-  window.addEventListener('resize', () => chart.resize());
-  redraw();
+  selector.addEventListener('change', () => render(selector.value));
+  render(selector.value);
 })();

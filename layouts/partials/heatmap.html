@@ -16,14 +16,12 @@
     <select id="yearSelector" class="heatmap-select" aria-label="{{ i18n "select_year" }}"></select>
   </div>
   <div class="heatmap-scroll">
-    <div id="heatmap"
+    <div id="heatmap" class="gh-heatmap"
       data-posts="{{ $entries | jsonify }}"
       data-lang="{{ .Page.Lang }}"
       data-word-label="{{ i18n "thousand_words" }}"
       data-empty="{{ i18n "no_articles" }}"></div>
   </div>
 </div>
-{{- $echarts := resources.Get "js/echarts.min.js" | fingerprint }}
-<script defer src="{{ $echarts.RelPermalink }}"></script>
 {{- $heatmapJS := resources.Get "js/heatmap.js" | resources.Minify | fingerprint }}
 <script defer src="{{ $heatmapJS.RelPermalink }}" integrity="{{ $heatmapJS.Data.Integrity }}" crossorigin="anonymous"></script>
