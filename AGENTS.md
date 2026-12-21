@@ -19,8 +19,8 @@
 
 ```bash
 git submodule update --init   # 首次克隆后初始化 PaperMod 主题
-hugo server                  # 本地预览（http://localhost:1313）
-hugo server -D               # 含草稿预览
+hugo server --baseURL http://localhost:1313   # 本地预览（必须覆盖 baseURL，否则链接跳到正式域名）
+hugo server -D --baseURL http://localhost:1313  # 含草稿预览
 hugo --minify                # 生产构建（与 CI 一致）
 ```
 

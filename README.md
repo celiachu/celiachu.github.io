@@ -6,7 +6,7 @@
 
 1. 安装 Hugo Extended `0.154.2`。
 2. 初始化主题：`git submodule update --init`。
-3. 预览：`hugo server`。预览草稿时使用 `hugo server -D`。
+3. 预览：`hugo server --baseURL http://localhost:1313`（必须覆盖 baseURL，否则导航会跳到正式域名）。预览草稿时加 `-D`。
 4. 生产构建：`hugo --minify`。输出位于已忽略的 `public/`。
 
 网站配置统一放在 `config.yml`。推送到 `master` 后，`.github/workflows/gh-pages.yml` 使用相同的 Hugo 版本构建，并将 `public/` 发布到 `gh-pages` 分支。GitHub Pages 仓库设置需要以 `gh-pages` 分支为发布源。

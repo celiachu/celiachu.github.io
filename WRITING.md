@@ -65,7 +65,7 @@ hugo new post/my-post-title --language en   # 英文
 ## 本地预览
 
 ```bash
-hugo server          # 预览正式内容
-hugo server -D       # 包含草稿
+hugo server --baseURL http://localhost:1313   # 预览正式内容
+hugo server -D --baseURL http://localhost:1313  # 包含草稿
 hugo --minify        # 生产构建，输出到 public/
 ```
