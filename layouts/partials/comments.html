@@ -1,79 +1,38 @@
-<section>
-  <h2>Comments</h2>
+<section class="comments">
+  <h2>{{ if eq .Lang "zh" }}参与讨论{{ else }}Join the conversation{{ end }}</h2>
   <div id="comments-giscus"></div>
 </section>
-<script type="text/javascript">
-function getCurrentTheme() {
-  const theme = document.documentElement.getAttribute('data-theme');
-  if (theme === 'dark' || theme === 'light') {
-    return theme;
-  }
-  return document.body.classList.contains('dark') ? 'dark' : 'light';
-}
+<script>
+  (() => {
+    const container = document.getElementById('comments-giscus');
+    if (!container) return;
 
-function setGiscusTheme(darkMode=false) {
-      const theme = darkMode ? "dark" : "light";
-      var iframe = document.querySelector('.giscus-frame');
+    const currentTheme = () => document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light';
+    const script = document.createElement('script');
+    script.src = 'https://giscus.app/client.js';
+    script.async = true;
+    script.crossOrigin = 'anonymous';
+    script.dataset.repo = {{ .Site.Params.giscus.repo | jsonify | safeJS }};
+    script.dataset.repoId = {{ .Site.Params.giscus.repoId | jsonify | safeJS }};
+    script.dataset.category = {{ .Site.Params.giscus.category | jsonify | safeJS }};
+    script.dataset.categoryId = {{ .Site.Params.giscus.categoryId | jsonify | safeJS }};
+    script.dataset.mapping = {{ .Site.Params.giscus.mapping | jsonify | safeJS }};
+    script.dataset.strict = '0';
+    script.dataset.reactionsEnabled = '1';
+    script.dataset.emitMetadata = '0';
+    script.dataset.inputPosition = {{ .Site.Params.giscus.position | jsonify | safeJS }};
+    script.dataset.lang = {{ (cond (eq .Lang "zh") "zh-CN" "en") | jsonify | safeJS }};
+    script.dataset.theme = currentTheme();
+    container.appendChild(script);
 
-      if (iframe) {
-	 var url = new URL(iframe.src);
-	 url.searchParams.set('theme', theme);
-	 iframe.src = url.toString();
+    new MutationObserver(() => {
+      const frame = document.querySelector('iframe.giscus-frame');
+      if (frame) {
+        frame.contentWindow.postMessage(
+          { giscus: { setConfig: { theme: currentTheme() } } },
+          'https://giscus.app'
+        );
       }
-}
-
-function loadComment(darkMode=false) {
-  const isChinese = "{{.Lang}}" == "zh";
-  const commentContainer = document.getElementById("comments-giscus");
-  
-  // Only proceed if container exists and visibility is not hidden
-  if (commentContainer !== null) {
-    if (!commentContainer.hasAttribute('data-giscus-loaded')) {
-      console.log('Initial giscus load');
-      const commentScript = document.createElement("script");
-      commentScript.setAttribute("src", "https://giscus.app/client.js");
-      commentScript.setAttribute("data-repo", "{{ .Site.Params.giscus.repo }}");
-      commentScript.setAttribute("data-repo-id", "{{ .Site.Params.giscus.repoId }}");
-      commentScript.setAttribute("data-category", "{{ .Site.Params.giscus.category }}");
-      commentScript.setAttribute("data-category-id", "{{ .Site.Params.giscus.categoryId }}");
-      commentScript.setAttribute("data-mapping", "pathname");
-      commentScript.setAttribute("data-strict", "0");
-      commentScript.setAttribute("data-reactions-enabled", "1");
-      commentScript.setAttribute("data-emit-metadata", "0");
-      commentScript.setAttribute("data-input-position", "bottom");
-      commentScript.setAttribute("data-theme", darkMode ? "dark" : "light");
-      commentScript.setAttribute("crossorigin", "anonymous");
-      commentScript.setAttribute("data-lang", isChinese ? "zh-CN": "en");
-      commentScript.setAttribute("async", "true");
-      commentContainer.appendChild(commentScript);
-      commentContainer.setAttribute('data-giscus-loaded', 'true');
-    }
-  }
-}
-
-let currentTheme = getCurrentTheme();
-loadComment(currentTheme === 'dark');
-
-// Watch for theme changes
-const themeObserver = new MutationObserver((mutations) => {
-    mutations.forEach((mutation) => {
-        if (mutation.type === 'attributes') {
-          const newTheme = getCurrentTheme();
-          if (newTheme !== currentTheme) {
-            currentTheme = newTheme;
-            setGiscusTheme(currentTheme === 'dark');
-          }
-        }
-    });
-});
-
-themeObserver.observe(document.documentElement, { 
-    attributes: true, 
-    attributeFilter: ['data-theme'] 
-});
-
-themeObserver.observe(document.body, { 
-    attributes: true, 
-    attributeFilter: ['class'] 
-});
+    }).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+  })();
 </script>
