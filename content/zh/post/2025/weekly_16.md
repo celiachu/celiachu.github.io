@@ -1,4 +1,5 @@
----title: "LifeWeekly #16 - 2025年第09周周报"
+---
+title: "LifeWeekly #16 - 2025年第09周周报"
 date: 2025-07-09T10:10:22+08:00
 draft: false
 categories: ["周报"]

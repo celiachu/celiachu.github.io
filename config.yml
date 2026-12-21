@@ -1,6 +1,6 @@
 baseURL: "https://celiachu.github.io"
 title: LybertiLife
-copyright: "© 2025 Lyberti"
+copyright: "© 2026 Lyberti"
 pagination:
   pagerSize: 5
 theme: hugo-PaperMod
@@ -13,9 +13,6 @@ buildExpired: false
 enableEmoji: true
 pygmentsUseClasses: true
 hasCJKLanguage: true
-
-author:
-  name: Lyberti
 
 minify:
   disableXML: true
@@ -30,7 +27,6 @@ params:
   DateFormat: "2006-01-02"
   math: true
   defaultTheme: auto
-  disableThemeToggle: false
 
   ShowFullTextInRSS: true
   ShowReadingTime: true
@@ -41,10 +37,8 @@ params:
   ShowWordCount: true
   ShowRssButtonInSectionTermList: true
   UseHugoToc: true
-  disableSpecial1stPost: false
+  disableSpecial1stPost: true
   disableScrollToTop: false
-  hidemeta: false
-  hideSummary: false
   comments: true
   showtoc: true
   tocopen: false
@@ -55,25 +49,9 @@ params:
   assets:
     disableHLJS: true
     favicon: "/favicon.ico"
-    favicon16x16:  "/favicon-16x16.png"
-    favicon32x32:  "/favicon-32x32.png"
-    apple_touch_icon:  "/apple-touch-icon.png"
 
   label:
-    text: "Home"
-    icon: /apple-touch-icon.png
-    iconHeight: 35
-
-  profileMode:
-    enabled: false
-    title: LybertiLife
-    imageUrl: "static/images/avatar.png"
-    imageTitle: "Lyberti"
-    buttons:
-      - name: Weekly
-        url: /weekly
-      - name: Archive
-        url: /archives
+    text: "LybertiLife"
 
   homeInfoParams:
     Title: "LybertiLife"
@@ -93,12 +71,10 @@ params:
       url: "/index.xml"
 
   analytics:
-    google:
-      SiteVerificationTag: 'xxx'
     umami:
       enable: true
       website_id: '3f2ade23-d97c-46a8-95db-80ddf979cf49'
-      url: 'https://umami-celiachus-projects.vercel.app/hugo-ladder'
+      url: 'https://umami-alpha-three.vercel.app/hugo-ladder'
 
   cover:
     hidden: true
@@ -106,7 +82,7 @@ params:
     hiddenInSingle: true
 
   editPost:
-    URL: "https://github.com/celiachu/celiachu.github.io/tree/main/content"
+    URL: "https://github.com/celiachu/celiachu.github.io/blob/master/content/zh"
     Text: "Suggest Changes"
     appendFilePath: true
 
@@ -134,6 +110,19 @@ languages:
     subtitle: "Yet Another Programming Blog"
     weight: 2
     contentDir: 'content/en'
+    params:
+      homeInfoParams:
+        Title: "LybertiLife"
+        Content: "Notes on software, reading, running, and the practice of paying attention."
+      socialIcons:
+        - name: github
+          url: "https://github.com/celiachu"
+        - name: email
+          url: "mailto:celiachu2077@foxmail.com"
+        - name: rss
+          url: "/en/index.xml"
+      editPost:
+        URL: "https://github.com/celiachu/celiachu.github.io/blob/master/content/en"
     taxonomies:
       category: categories
       tag: tags
@@ -141,7 +130,7 @@ languages:
     menu:
       main:
         - name: Weekly
-          url: /series/
+          url: /series/weekly-report/
           weight: 10
         - name: Archive
           url: /archives
@@ -161,10 +150,12 @@ languages:
         - name: Search
           url: /search
           weight: 60
+        - name: About
+          url: /about_me/
+          weight: 70
         - identifier: categories
-          name: "categories"
+          name: "Categories"
           url: /categories/
-          post: ' ▾'
           weight: 100
   zh:
     title: "LybertiLife"
@@ -199,6 +190,9 @@ languages:
         - name: 搜索
           url: /search
           weight: 50
+        - name: 关于
+          url: /about_me/
+          weight: 70
         - identifier: series
           name: 系列
           url: /series/
@@ -206,7 +200,6 @@ languages:
         - identifier: categories
           name: "分类"
           url: /categories/
-          post: ' ▾'
           weight: 100
 
 markup:
@@ -224,9 +217,3 @@ outputs:
     - HTML
     - RSS
     - JSON
-
-services:
-  instagram:
-    disableInlineCSS: false
-  x:
-    disableInlineCSS: false
