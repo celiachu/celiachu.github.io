@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Tech on LybertiLife</title>
+    <link>https://blog.lyberti.xyz/en/tags/tech/</link>
+    <description>Recent content in Tech on LybertiLife</description>
+    <generator>Hugo -- 0.154.2</generator>
+    <language>en</language>
+    <copyright>2026 Lyberti</copyright>
+    <lastBuildDate>Wed, 16 Jul 2025 19:33:26 +0800</lastBuildDate>
+    <atom:link href="https://blog.lyberti.xyz/en/tags/tech/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Implementing a testing framework from scratch: Hope project practice record</title>
+      <link>https://blog.lyberti.xyz/en/post/2025/reinventing-testing-from-scratch/</link>
+      <pubDate>Wed, 16 Jul 2025 19:33:26 +0800</pubDate>
+      <guid>https://blog.lyberti.xyz/en/post/2025/reinventing-testing-from-scratch/</guid>
+      <description>An engineering record that records how to implement the JavaScript unit testing framework Hope from scratch, covering core content such as design motivation, module division, hook mechanism, execution sequence, and architectural thinking.</description>
+      <content:encoded><![CDATA[<h1 id="implement-a-testing-framework-from-scratch-hope-project-practice-record">Implement a testing framework from scratch: Hope project practice record</h1>
+<h2 id="origin">Origin</h2>
+<p>Why implement a testing framework yourself?</p>
+<blockquote>
+<p>Read <a href="https://ramsayleung.github.io/zh/post/2025/reinvent_unit_test/">&ldquo;Reinventing the Wheel Series (1): Unit Testing Framework&rdquo;</a>. This project is the practice of this article. Because I have also used Jest and Mocha and understand the functions of these two test frameworks, I tried to implement a new test framework myself, which did not solve other pain points. In order to learn js code and CLI architecture.</p>
+</blockquote>
+<h2 id="project-directory-structure-overview">Project directory structure overview</h2>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span><span class="lnt">2
+</span><span class="lnt">3
+</span><span class="lnt">4
+</span><span class="lnt">5
+</span><span class="lnt">6
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-fallback" data-lang="fallback"><span class="line"><span class="cl">hope-test/
+</span></span><span class="line"><span class="cl">├── src/
+</span></span><span class="line"><span class="cl">│   ├── hope.ts      // core test framework
+</span></span><span class="line"><span class="cl">│   └── pray.ts      // command-line interface
+</span></span><span class="line"><span class="cl">├── tests/           // test cases
+</span></span><span class="line"><span class="cl">├── package.json
+</span></span></code></pre></td></tr></table>
+</div>
+</div><ul>
+<li><code>hope.ts</code>: The core of the test framework, responsible for test registration, hook execution, assertions, error classification and other logic</li>
+<li><code>pray.ts</code>: CLI entry, responsible for parameter parsing, result display, and report generation</li>
+</ul>
+<h2 id="core-design-concept">Core Design Concept</h2>
+<h3 id="hope-class">Hope class</h3>
+<p>Core attributes include:</p>
+<ul>
+<li><code>suites</code>: complete test suite tree structure</li>
+<li><code>currentSuite</code>: the suite currently being registered</li>
+<li><code>passes/fails/errors</code>: Execution result classification</li>
+</ul>
+<h3 id="test-registration-mechanism">Test registration mechanism</h3>
+<p>The basic form of registering a test case in a test file is as follows:</p>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span><span class="lnt">2
+</span><span class="lnt">3
+</span><span class="lnt">4
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-ts" data-lang="ts"><span class="line"><span class="cl"><span class="kr">import</span> <span class="p">{</span> <span class="nx">test</span> <span class="p">}</span> <span class="kr">from</span> <span class="s2">&#34;../src/hope&#34;</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl"><span class="nx">test</span><span class="p">(</span><span class="s2">&#34;my first test&#34;</span><span class="p">,</span> <span class="p">()</span> <span class="o">=&gt;</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="c1">// some logic
+</span></span></span><span class="line"><span class="cl"><span class="p">});</span>
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>These registration codes are executed &ldquo;when the module is loaded&rdquo;, and Hope will register the test information into <code>currentSuite.tests</code>.</p>
+<h3 id="suite-nesting-and-tree-structure">Suite nesting and tree structure</h3>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span><span class="lnt">2
+</span><span class="lnt">3
+</span><span class="lnt">4
+</span><span class="lnt">5
+</span><span class="lnt">6
+</span><span class="lnt">7
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-ts" data-lang="ts"><span class="line"><span class="cl"><span class="nx">describe</span><span class="p">(</span><span class="s2">&#34;Suite A&#34;</span><span class="p">,</span> <span class="p">()</span> <span class="o">=&gt;</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">test</span><span class="p">(</span><span class="s2">&#34;Test A1&#34;</span><span class="p">,</span> <span class="p">()</span> <span class="o">=&gt;</span> <span class="p">{});</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">  <span class="nx">describe</span><span class="p">(</span><span class="s2">&#34;Suite B&#34;</span><span class="p">,</span> <span class="p">()</span> <span class="o">=&gt;</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="nx">test</span><span class="p">(</span><span class="s2">&#34;Test B1&#34;</span><span class="p">,</span> <span class="p">()</span> <span class="o">=&gt;</span> <span class="p">{});</span>
+</span></span><span class="line"><span class="cl">  <span class="p">});</span>
+</span></span><span class="line"><span class="cl"><span class="p">});</span>
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>This structure ultimately forms a tree:</p>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span><span class="lnt">2
+</span><span class="lnt">3
+</span><span class="lnt">4
+</span><span class="lnt">5
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-fallback" data-lang="fallback"><span class="line"><span class="cl">root
+</span></span><span class="line"><span class="cl">├── Suite A
+</span></span><span class="line"><span class="cl">│   ├── Test A1
+</span></span><span class="line"><span class="cl">│   └── Suite B
+</span></span><span class="line"><span class="cl">│       └── Test B1
+</span></span></code></pre></td></tr></table>
+</div>
+</div><h3 id="hook-system-and-execution-sequence">Hook system and execution sequence</h3>
+<p>Supports four hooks: <code>beforeAll</code>, <code>beforeEach</code>, <code>afterEach</code>, <code>afterAll</code></p>
+<p>Execution sequence:</p>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt"> 1
+</span><span class="lnt"> 2
+</span><span class="lnt"> 3
+</span><span class="lnt"> 4
+</span><span class="lnt"> 5
+</span><span class="lnt"> 6
+</span><span class="lnt"> 7
+</span><span class="lnt"> 8
+</span><span class="lnt"> 9
+</span><span class="lnt">10
+</span><span class="lnt">11
+</span><span class="lnt">12
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-text" data-lang="text"><span class="line"><span class="cl">A beforeAll
+</span></span><span class="line"><span class="cl">A beforeEach
+</span></span><span class="line"><span class="cl">Test A1
+</span></span><span class="line"><span class="cl">A afterEach
+</span></span><span class="line"><span class="cl">B beforeAll
+</span></span><span class="line"><span class="cl">A beforeEach
+</span></span><span class="line"><span class="cl">B beforeEach
+</span></span><span class="line"><span class="cl">Test B1
+</span></span><span class="line"><span class="cl">B afterEach
+</span></span><span class="line"><span class="cl">A afterEach
+</span></span><span class="line"><span class="cl">B afterAll
+</span></span><span class="line"><span class="cl">A afterAll
+</span></span></code></pre></td></tr></table>
+</div>
+</div><blockquote>
+<p>The beforeEach hook will be executed from the parent to the child. The specific code for collecting hooks is a while loop that continuously collects from the parent node.
+Special note: The execution order of <code>afterEach</code> is reversed, so <code>reverse()</code> is required</p>
+</blockquote>
+<h2 id="-cli-module-prayts">📂 CLI module (pray.ts)</h2>
+<ul>
+<li>Use <code>minimist</code> to parse command line arguments</li>
+<li>Determine the output mode (terse/JSON/future HTML) based on parameters</li>
+</ul>
+<h2 id="error-handling-mechanism">Error handling mechanism</h2>
+<p>The framework distinguishes between two types of errors:</p>
+<table>
+  <thead>
+      <tr>
+          <th>Classification</th>
+          <th>Description</th>
+          <th>Example</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>fail</code></td>
+          <td>Assertion failed</td>
+          <td><code>assert(false)</code></td>
+      </tr>
+      <tr>
+          <td><code>error</code></td>
+          <td>Exception interrupt</td>
+          <td><code>throw new Error()</code></td>
+      </tr>
+  </tbody>
+</table>
+<blockquote>
+<p>The runHooks method does not handle the exception, and the exception will be caught by try&hellip;catch in <code>runSuite()</code>.</p>
+</blockquote>
+<h2 id="life-cycle">life cycle</h2>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span><span class="lnt">2
+</span><span class="lnt">3
+</span><span class="lnt">4
+</span><span class="lnt">5
+</span><span class="lnt">6
+</span><span class="lnt">7
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-gdscript3" data-lang="gdscript3"><span class="line"><span class="cl"><span class="p">[</span><span class="nb">load</span> <span class="n">tests</span><span class="p">]</span> <span class="o">=&gt;</span> <span class="p">[</span><span class="n">register</span> <span class="n">describe</span><span class="o">/</span><span class="n">test</span><span class="p">]</span> <span class="o">=&gt;</span> <span class="p">[</span><span class="n">build</span> <span class="n">suite</span> <span class="n">tree</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">         <span class="err">↓</span>
+</span></span><span class="line"><span class="cl">     <span class="p">[</span><span class="n">hope</span><span class="o">.</span><span class="n">run</span><span class="p">()]</span>
+</span></span><span class="line"><span class="cl">         <span class="err">↓</span>
+</span></span><span class="line"><span class="cl"><span class="p">[</span><span class="n">runSuite</span> <span class="n">recursively</span><span class="p">:</span> <span class="n">beforeAll</span> <span class="err">→</span> <span class="n">tests</span> <span class="err">→</span> <span class="n">afterAll</span> <span class="n">at</span> <span class="n">each</span> <span class="n">level</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">         <span class="err">↓</span>
+</span></span><span class="line"><span class="cl">  <span class="p">[</span><span class="n">generate</span> <span class="n">report</span><span class="p">:</span> <span class="n">console</span><span class="o">/</span><span class="n">json</span><span class="p">]</span>
+</span></span></code></pre></td></tr></table>
+</div>
+</div><h2 id="summary">Summary</h2>
+<p>I have read this article a hundred times without actually writing one myself.</p>
+]]></content:encoded>
+    </item>
+  </channel>
+</rss>

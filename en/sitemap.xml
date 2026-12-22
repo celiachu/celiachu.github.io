@@ -1,106 +1,679 @@
-
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://celiachu.github.io/en/guestbook/</loc>
+    <loc>https://blog.lyberti.xyz/en/about_me/</loc>
+    <lastmod>2026-09-30T00:00:00+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/about_me/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/about_me/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/</loc>
+    <lastmod>2026-09-30T00:00:00+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/categories/</loc>
+    <lastmod>2026-05-31T16:41:57+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/categories/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/categories/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/post/2026/weekly_29/</loc>
+    <lastmod>2026-05-31T16:41:57+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/post/2026/weekly_29/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/post/2026/weekly_29/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/post/</loc>
+    <lastmod>2026-05-31T16:41:57+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/post/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/post/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/series/</loc>
+    <lastmod>2026-05-31T16:41:57+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/series/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/series/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/tags/</loc>
+    <lastmod>2026-05-31T16:41:57+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/tags/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/categories/weekly/</loc>
+    <lastmod>2026-05-31T16:41:57+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/tags/weekly/</loc>
+    <lastmod>2026-05-31T16:41:57+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/tags/weekly/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/tags/weekly/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/series/weekly-report/</loc>
+    <lastmod>2026-05-31T16:41:57+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/series/weekly-report/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/series/weekly-report/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/post/2026/weekly_28/</loc>
+    <lastmod>2026-03-19T15:11:02+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/post/2026/weekly_28/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/post/2026/weekly_28/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/post/2026/weekly_27/</loc>
+    <lastmod>2026-02-25T15:11:02+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/post/2026/weekly_27/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/post/2026/weekly_27/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/post/2025/weekly_26/</loc>
+    <lastmod>2025-12-31T15:12:50+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/post/2025/weekly_26/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/post/2025/weekly_26/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/post/2025/weekly_25/</loc>
+    <lastmod>2025-09-26T20:00:00+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/post/2025/weekly_25/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/post/2025/weekly_25/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/post/2025/weekly_24/</loc>
+    <lastmod>2025-09-19T16:51:36+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/post/2025/weekly_24/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/post/2025/weekly_24/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/post/2025/weekly_23/</loc>
+    <lastmod>2025-09-08T18:40:24+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/post/2025/weekly_23/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/post/2025/weekly_23/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/post/2025/weekly_22/</loc>
+    <lastmod>2025-08-29T18:19:46+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/post/2025/weekly_22/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/post/2025/weekly_22/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/post/2025/weekly_21/</loc>
+    <lastmod>2025-08-22T08:22:47+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/post/2025/weekly_21/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/post/2025/weekly_21/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/post/2025/weekly_20/</loc>
+    <lastmod>2025-08-17T15:07:51+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/post/2025/weekly_20/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/post/2025/weekly_20/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/tags/energy-management/</loc>
+    <lastmod>2025-08-10T11:23:38+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/post/2025/weekly_19/</loc>
+    <lastmod>2025-08-10T11:23:38+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/post/2025/weekly_19/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/post/2025/weekly_19/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/post/2025/weekly_18/</loc>
+    <lastmod>2025-08-02T16:28:39+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/post/2025/weekly_18/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/post/2025/weekly_18/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/post/2025/weekly_17/</loc>
+    <lastmod>2025-07-28T00:17:01+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/post/2025/weekly_17/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/post/2025/weekly_17/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/categories/blog/</loc>
+    <lastmod>2025-07-16T19:33:26+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/categories/blog/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/categories/blog/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/series/blog/</loc>
+    <lastmod>2025-07-16T19:33:26+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/series/blog/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/series/blog/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/post/2025/reinventing-testing-from-scratch/</loc>
+    <lastmod>2025-07-16T19:33:26+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/post/2025/reinventing-testing-from-scratch/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/post/2025/reinventing-testing-from-scratch/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/tags/tech/</loc>
+    <lastmod>2025-07-16T19:33:26+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/tags/tech/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/tags/tech/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/tags/testing/</loc>
+    <lastmod>2025-07-16T19:33:26+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/tags/testing/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/tags/testing/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/post/2025/weekly_16/</loc>
+    <lastmod>2025-07-09T10:10:22+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/post/2025/weekly_16/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/post/2025/weekly_16/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/post/2025/weekly_15/</loc>
+    <lastmod>2025-06-06T18:15:27+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/post/2025/weekly_15/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/post/2025/weekly_15/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/post/2025/weekly_14/</loc>
+    <lastmod>2025-05-30T18:27:32+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/post/2025/weekly_14/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/post/2025/weekly_14/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/post/2025/weekly_13/</loc>
+    <lastmod>2025-05-08T14:00:42+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/post/2025/weekly_13/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/post/2025/weekly_13/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/post/2025/weekly_12/</loc>
+    <lastmod>2025-03-31T00:25:37+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/post/2025/weekly_12/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/post/2025/weekly_12/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/post/2025/weekly_11/</loc>
+    <lastmod>2025-03-01T00:25:37+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/post/2025/weekly_11/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/post/2025/weekly_11/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/post/2025/weekly_10/</loc>
+    <lastmod>2025-01-06T10:05:23+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/post/2025/weekly_10/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/post/2025/weekly_10/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/guestbook/</loc>
     <lastmod>2025-01-03T11:20:00+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh"
-                href="https://celiachu.github.io/guestbook/"
+                href="https://blog.lyberti.xyz/guestbook/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://celiachu.github.io/en/guestbook/"
+                href="https://blog.lyberti.xyz/en/guestbook/"
                 />
   </url><url>
-    <loc>https://celiachu.github.io/en/</loc>
-    <lastmod>2025-01-03T11:20:00+08:00</lastmod>
+    <loc>https://blog.lyberti.xyz/en/tags/cognition/</loc>
+    <lastmod>2024-12-31T08:30:52+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/tags/life-growth/</loc>
+    <lastmod>2024-12-31T08:30:52+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/post/2024/celiachu_weekly_9/</loc>
+    <lastmod>2024-12-31T08:30:52+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh"
-                href="https://celiachu.github.io/"
+                href="https://blog.lyberti.xyz/post/2024/celiachu_weekly_9/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://celiachu.github.io/en/"
+                href="https://blog.lyberti.xyz/en/post/2024/celiachu_weekly_9/"
                 />
   </url><url>
-    <loc>https://celiachu.github.io/en/archives/</loc>
+    <loc>https://blog.lyberti.xyz/en/tags/movie/</loc>
+    <lastmod>2024-12-31T08:30:52+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/tags/music/</loc>
+    <lastmod>2024-12-31T08:30:52+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/tags/personal-summary/</loc>
+    <lastmod>2024-12-31T08:30:52+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/tags/read/</loc>
+    <lastmod>2024-12-31T08:30:52+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/tags/year-in-review/</loc>
+    <lastmod>2024-12-31T08:30:52+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/tags/fitness/</loc>
+    <lastmod>2024-06-15T08:30:52+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/post/2024/celiachu_weekly_8/</loc>
+    <lastmod>2024-06-15T08:30:52+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh"
-                href="https://celiachu.github.io/archives/"
+                href="https://blog.lyberti.xyz/post/2024/celiachu_weekly_8/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://celiachu.github.io/en/archives/"
+                href="https://blog.lyberti.xyz/en/post/2024/celiachu_weekly_8/"
                 />
   </url><url>
-    <loc>https://celiachu.github.io/en/art/</loc>
+    <loc>https://blog.lyberti.xyz/en/post/2024/celiachu_weekly_7/</loc>
+    <lastmod>2024-05-10T18:00:00+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh"
-                href="https://celiachu.github.io/art/"
+                href="https://blog.lyberti.xyz/post/2024/celiachu_weekly_7/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://celiachu.github.io/en/art/"
+                href="https://blog.lyberti.xyz/en/post/2024/celiachu_weekly_7/"
                 />
   </url><url>
-    <loc>https://celiachu.github.io/en/categories/</loc>
+    <loc>https://blog.lyberti.xyz/en/post/2024/celiachu_weekly_6/</loc>
+    <lastmod>2024-04-28T09:37:30+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh"
-                href="https://celiachu.github.io/categories/"
+                href="https://blog.lyberti.xyz/post/2024/celiachu_weekly_6/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://celiachu.github.io/en/categories/"
+                href="https://blog.lyberti.xyz/en/post/2024/celiachu_weekly_6/"
                 />
   </url><url>
-    <loc>https://celiachu.github.io/en/search/</loc>
+    <loc>https://blog.lyberti.xyz/en/post/2024/celiachu_weekly_5/</loc>
+    <lastmod>2024-04-19T10:05:18+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh"
-                href="https://celiachu.github.io/search/"
+                href="https://blog.lyberti.xyz/post/2024/celiachu_weekly_5/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://celiachu.github.io/en/search/"
+                href="https://blog.lyberti.xyz/en/post/2024/celiachu_weekly_5/"
                 />
   </url><url>
-    <loc>https://celiachu.github.io/en/series/</loc>
+    <loc>https://blog.lyberti.xyz/en/post/2024/celiachu_weekly_4/</loc>
+    <lastmod>2024-04-01T10:04:09+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh"
-                href="https://celiachu.github.io/series/"
+                href="https://blog.lyberti.xyz/post/2024/celiachu_weekly_4/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://celiachu.github.io/en/series/"
+                href="https://blog.lyberti.xyz/en/post/2024/celiachu_weekly_4/"
                 />
   </url><url>
-    <loc>https://celiachu.github.io/en/sponsors/</loc>
-  </url><url>
-    <loc>https://celiachu.github.io/en/tags/</loc>
+    <loc>https://blog.lyberti.xyz/en/post/2024/celiachu_weekly_3/</loc>
+    <lastmod>2024-01-02T22:00:00+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh"
-                href="https://celiachu.github.io/tags/"
+                href="https://blog.lyberti.xyz/post/2024/celiachu_weekly_3/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://celiachu.github.io/en/tags/"
+                href="https://blog.lyberti.xyz/en/post/2024/celiachu_weekly_3/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/tags/reading-sharing/</loc>
+    <lastmod>2024-01-02T22:00:00+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/tags/summarize/</loc>
+    <lastmod>2024-01-02T22:00:00+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/post/2023/celiachu_weekly_2/</loc>
+    <lastmod>2023-12-25T22:25:38+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/post/2023/celiachu_weekly_2/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/post/2023/celiachu_weekly_2/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/tags/reading-list/</loc>
+    <lastmod>2023-12-25T22:25:38+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/post/2023/celiachu_weekly_1/</loc>
+    <lastmod>2023-12-15T08:25:38+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/post/2023/celiachu_weekly_1/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/post/2023/celiachu_weekly_1/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/archives/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/archives/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/archives/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/art/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/art/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/art/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/tags/install/</loc>
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/tags/openclaw/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/tags/openclaw/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/tags/openclaw/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/search/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/search/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/search/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/sponsors/</loc>
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/categories/tech/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/categories/tech/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/categories/tech/"
+                />
+  </url><url>
+    <loc>https://blog.lyberti.xyz/en/tags/windows/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://blog.lyberti.xyz/tags/windows/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://blog.lyberti.xyz/en/tags/windows/"
                 />
   </url>
 </urlset>

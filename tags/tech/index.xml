@@ -2,18 +2,18 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Tech on LybertiLife</title>
-    <link>https://celiachu.github.io/tags/tech/</link>
+    <link>https://blog.lyberti.xyz/tags/tech/</link>
     <description>Recent content in Tech on LybertiLife</description>
-    <generator>Hugo -- 0.162.1</generator>
+    <generator>Hugo -- 0.154.2</generator>
     <language>zh</language>
-    <copyright>2025 Lyberti</copyright>
+    <copyright>2026 Lyberti</copyright>
     <lastBuildDate>Wed, 16 Jul 2025 19:33:26 +0800</lastBuildDate>
-    <atom:link href="https://celiachu.github.io/tags/tech/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://blog.lyberti.xyz/tags/tech/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>从零实现一个测试框架：Hope 项目实践记录</title>
-      <link>https://celiachu.github.io/post/2025/reinventing-testing-from-scratch/</link>
+      <link>https://blog.lyberti.xyz/post/2025/reinventing-testing-from-scratch/</link>
       <pubDate>Wed, 16 Jul 2025 19:33:26 +0800</pubDate>
-      <guid>https://celiachu.github.io/post/2025/reinventing-testing-from-scratch/</guid>
+      <guid>https://blog.lyberti.xyz/post/2025/reinventing-testing-from-scratch/</guid>
       <description>一篇记录如何从零实现 JavaScript 单元测试框架 Hope 的工程实录，涵盖设计动机、模块划分、钩子机制、执行顺序、架构思考等核心内容</description>
       <content:encoded><![CDATA[<h1 id="从零实现一个测试框架hope-项目实践记录">从零实现一个测试框架：Hope 项目实践记录</h1>
 <h2 id="缘起">缘起</h2>
@@ -152,25 +152,25 @@
 <h2 id="错误处理机制">错误处理机制</h2>
 <p>框架区分两种错误：</p>
 <table>
-	<thead>
-			<tr>
-					<th>分类</th>
-					<th>说明</th>
-					<th>示例</th>
-			</tr>
-	</thead>
-	<tbody>
-			<tr>
-					<td><code>fail</code></td>
-					<td>断言失败</td>
-					<td><code>assert(false)</code></td>
-			</tr>
-			<tr>
-					<td><code>error</code></td>
-					<td>异常中断</td>
-					<td><code>throw new Error()</code></td>
-			</tr>
-	</tbody>
+  <thead>
+      <tr>
+          <th>分类</th>
+          <th>说明</th>
+          <th>示例</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>fail</code></td>
+          <td>断言失败</td>
+          <td><code>assert(false)</code></td>
+      </tr>
+      <tr>
+          <td><code>error</code></td>
+          <td>异常中断</td>
+          <td><code>throw new Error()</code></td>
+      </tr>
+  </tbody>
 </table>
 <blockquote>
 <p>runHooks 方法未处理异常，异常将由 <code>runSuite()</code> 中的 try&hellip;catch 捕获。</p>

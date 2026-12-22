@@ -2,18 +2,29 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>LybertiLife</title>
-    <link>https://celiachu.github.io/</link>
+    <link>https://blog.lyberti.xyz/</link>
     <description>Recent content on LybertiLife</description>
-    <generator>Hugo -- 0.162.1</generator>
+    <generator>Hugo -- 0.154.2</generator>
     <language>zh</language>
-    <copyright>2025 Lyberti</copyright>
-    <lastBuildDate>Sun, 31 May 2026 16:41:57 +0800</lastBuildDate>
-    <atom:link href="https://celiachu.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <copyright>2026 Lyberti</copyright>
+    <lastBuildDate>Wed, 30 Sep 2026 00:00:00 +0800</lastBuildDate>
+    <atom:link href="https://blog.lyberti.xyz/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>关于我</title>
+      <link>https://blog.lyberti.xyz/about_me/</link>
+      <pubDate>Wed, 30 Sep 2026 00:00:00 +0800</pubDate>
+      <guid>https://blog.lyberti.xyz/about_me/</guid>
+      <description>关于 LybertiLife 和这里的写作。</description>
+      <content:encoded><![CDATA[<p>这里是 <strong>LybertiLife</strong>，我在这里记录软件工程、阅读、跑步和日常生活中的思考。</p>
+<p>写作能帮我看清一个想法，也给未来的自己留下一份可回看的记录。周报是持续更新的生活笔记，技术文章则整理实践中的问题和收获。</p>
+<p>你可以在 <a href="https://github.com/celiachu">GitHub</a> 找到我的项目，也可以发邮件到 <a href="mailto:celiachu2077@foxmail.com">celiachu2077@foxmail.com</a> 与我交流。</p>
+]]></content:encoded>
+    </item>
     <item>
       <title>LifeWeekly #29 - 2026年第 19 周周报</title>
-      <link>https://celiachu.github.io/post/2026/weekly_29/</link>
+      <link>https://blog.lyberti.xyz/post/2026/weekly_29/</link>
       <pubDate>Sun, 31 May 2026 16:41:57 +0800</pubDate>
-      <guid>https://celiachu.github.io/post/2026/weekly_29/</guid>
+      <guid>https://blog.lyberti.xyz/post/2026/weekly_29/</guid>
       <description>2026年第 19 周周报（总第29期）</description>
       <content:encoded><![CDATA[<h2 id="两月-ai-agent-思考">两月 AI agent 思考</h2>
 <p>这两个月可以说是深度使用agent进行开发了，接触了CLI模式和现在的SOLO模式。尝试了SKILLS和MCP的玩法。每一次体验新的模型和新的工具都是惊喜，但是惊喜是稍纵即逝的，情绪迅速从“哇竟然能做到这样”到“靠，为什么不能那样”。接下来聊聊我这两个月折腾了些什么。</p>
@@ -58,9 +69,9 @@
     </item>
     <item>
       <title>LifeWeekly #28 - 2026 年第 10 周周报</title>
-      <link>https://celiachu.github.io/post/2026/weekly_28/</link>
+      <link>https://blog.lyberti.xyz/post/2026/weekly_28/</link>
       <pubDate>Thu, 19 Mar 2026 15:11:02 +0800</pubDate>
-      <guid>https://celiachu.github.io/post/2026/weekly_28/</guid>
+      <guid>https://blog.lyberti.xyz/post/2026/weekly_28/</guid>
       <description>2026 年第 10 周周报（总第 28 期），记录本周的见闻与思考。包含对跑步的感悟、《强风吹拂》与《陈行甲》的阅读心得，以及对农业差距的反思。</description>
       <content:encoded><![CDATA[<blockquote>
 <p>📅 <strong>时间坐标</strong>：2026-03-19 15:11:02 | 2026 年第 <strong>78</strong> 天 | 3 月第 <strong>3</strong> 周 | 2026 年第 <strong>10</strong> 周</p>
@@ -112,9 +123,9 @@
     </item>
     <item>
       <title>LifeWeekly #27 - 2026 年第 9 周周报</title>
-      <link>https://celiachu.github.io/post/2026/weekly_27/</link>
+      <link>https://blog.lyberti.xyz/post/2026/weekly_27/</link>
       <pubDate>Wed, 25 Feb 2026 15:11:02 +0800</pubDate>
-      <guid>https://celiachu.github.io/post/2026/weekly_27/</guid>
+      <guid>https://blog.lyberti.xyz/post/2026/weekly_27/</guid>
       <description>2026 年第 9 周周报（总第 27 期），记录本周的见闻与思考。包含对算法逻辑的洞察、思维方式的复盘以及 2025 年度总结。</description>
       <content:encoded><![CDATA[<blockquote>
 <p>📅 <strong>时间坐标</strong>：2026-02-25 15:11:02 | 2026 年第 <strong>56</strong> 天 | 2 月第 <strong>4</strong> 周 | 2026 年第 <strong>9</strong> 周的第 <strong>3</strong> 天</p>
@@ -221,9 +232,9 @@
     </item>
     <item>
       <title>LifeWeekly #26 - 2025年第 52 周周报</title>
-      <link>https://celiachu.github.io/post/2025/weekly_26/</link>
+      <link>https://blog.lyberti.xyz/post/2025/weekly_26/</link>
       <pubDate>Wed, 31 Dec 2025 15:12:50 +0800</pubDate>
-      <guid>https://celiachu.github.io/post/2025/weekly_26/</guid>
+      <guid>https://blog.lyberti.xyz/post/2025/weekly_26/</guid>
       <description>2025年第 52 周周报（总第26期），年终总结</description>
       <content:encoded><![CDATA[<h1 id="lifeweekly-26---2025年第-52-周周报">LifeWeekly #26 - 2025年第 52 周周报</h1>
 <p>从 2023 年末开始写周刊，记得当时看到很多年终总结，自己也想写一个，但苦于没有内容。终于在 2024 年写出了一篇还算满意的回顾，清楚地梳理了一整年的点滴。回顾不是目的，更好地走向未来才是。</p>
@@ -278,9 +289,9 @@
     </item>
     <item>
       <title>LifeWeekly #25 - 2025年第 39 周周报</title>
-      <link>https://celiachu.github.io/post/2025/weekly_25/</link>
+      <link>https://blog.lyberti.xyz/post/2025/weekly_25/</link>
       <pubDate>Fri, 26 Sep 2025 20:00:00 +0800</pubDate>
-      <guid>https://celiachu.github.io/post/2025/weekly_25/</guid>
+      <guid>https://blog.lyberti.xyz/post/2025/weekly_25/</guid>
       <description>2025年第 39 周周报（总第25期），记录本周的见闻与思考</description>
       <content:encoded><![CDATA[<h1 id="-观点表达的困局与时代的镜像">💡 观点：表达的困局与时代的镜像</h1>
 <p>写作这件事，越深入越觉其难。起初总以为“没灵感”是最大障碍，可真到存货耗尽时才惊觉：比灵感枯竭更棘手的，是如何与自己的观点和解——既要判断它是否值得被讨论，又要斟酌讨论的角度是否妥帖，连遣词造句都需反复打磨。
@@ -302,9 +313,9 @@
     </item>
     <item>
       <title>LifeWeekly #24 - 2025年第 38 周周报</title>
-      <link>https://celiachu.github.io/post/2025/weekly_24/</link>
+      <link>https://blog.lyberti.xyz/post/2025/weekly_24/</link>
       <pubDate>Fri, 19 Sep 2025 16:51:36 +0800</pubDate>
-      <guid>https://celiachu.github.io/post/2025/weekly_24/</guid>
+      <guid>https://blog.lyberti.xyz/post/2025/weekly_24/</guid>
       <description>2025年第 38 周周报（总第24期），记录本周的见闻与思考</description>
       <content:encoded><![CDATA[<h2 id="-所听">🎧 所听</h2>
 <p>这周最触动我的节目
@@ -325,9 +336,9 @@
     </item>
     <item>
       <title>LifeWeekly #23 - 2025年第 36 周周报</title>
-      <link>https://celiachu.github.io/post/2025/weekly_23/</link>
+      <link>https://blog.lyberti.xyz/post/2025/weekly_23/</link>
       <pubDate>Mon, 08 Sep 2025 18:40:24 +0800</pubDate>
-      <guid>https://celiachu.github.io/post/2025/weekly_23/</guid>
+      <guid>https://blog.lyberti.xyz/post/2025/weekly_23/</guid>
       <description>2025年第 36 周周报（总第23期），可能性与确定性——对生成式大语言模型的一点思考</description>
       <content:encoded><![CDATA[<h1 id="主题可能性与确定性对生成式大语言模型的一点思考">主题：可能性与确定性——对生成式大语言模型的一点思考</h1>
 <p>“交流是在寻找可能性。”</p>
@@ -343,9 +354,9 @@
     </item>
     <item>
       <title>LifeWeekly #22 - 2025年第 35 周周报</title>
-      <link>https://celiachu.github.io/post/2025/weekly_22/</link>
+      <link>https://blog.lyberti.xyz/post/2025/weekly_22/</link>
       <pubDate>Fri, 29 Aug 2025 18:19:46 +0800</pubDate>
-      <guid>https://celiachu.github.io/post/2025/weekly_22/</guid>
+      <guid>https://blog.lyberti.xyz/post/2025/weekly_22/</guid>
       <description>2025年第 35 周周报（总第22期），记录本周的见闻与思考</description>
       <content:encoded><![CDATA[<h1 id="小镇喧嚣与草台班的运作一个读者的五年断想">《小镇喧嚣》与草台班的运作：一个读者的五年断想</h1>
 <p>刚刚合上《小镇喧嚣》的最后一页，才惊觉时间已从三月悄然滑向八月底。一本社科著作，理当速战速决以求思路连贯，我却断断续续耗去了近五个月。时间拉长了，阅读时的心境与思考也悄然变化。最初是为解惑而去——此前社交媒体上“草台论”盛行，其核心观点认为世界的运作往往并非精密严谨，而更像一个临时搭就的草台班子。参加工作后，我对这种观察愈加深信不疑，但同时也生出新的感叹：即便是个草台班子，其搭建与维持也绝非易事，背后自有其复杂的逻辑。于是，我循着一些可信渠道的推荐，先读了《置身事内》，再翻开这本《小镇喧嚣》，企图从中窥见社会基层运转的真实规则。</p>
@@ -365,9 +376,9 @@
     </item>
     <item>
       <title>LifeWeekly #21 - 2025年第 34 周周报 反对AI速胜论与速败论</title>
-      <link>https://celiachu.github.io/post/2025/weekly_21/</link>
+      <link>https://blog.lyberti.xyz/post/2025/weekly_21/</link>
       <pubDate>Fri, 22 Aug 2025 08:22:47 +0800</pubDate>
-      <guid>https://celiachu.github.io/post/2025/weekly_21/</guid>
+      <guid>https://blog.lyberti.xyz/post/2025/weekly_21/</guid>
       <description>2025年第 34 周周报（总第21期），反对AI速胜论与速败论</description>
       <content:encoded><![CDATA[<h1 id="反对ai速胜论与速败论">反对AI速胜论与速败论</h1>
 <h2 id="关于ai速胜论">关于AI速胜论</h2>
@@ -392,9 +403,9 @@
     </item>
     <item>
       <title>LifeWeekly #20 - 2025年第 33 周周报</title>
-      <link>https://celiachu.github.io/post/2025/weekly_20/</link>
+      <link>https://blog.lyberti.xyz/post/2025/weekly_20/</link>
       <pubDate>Sun, 17 Aug 2025 15:07:51 +0800</pubDate>
-      <guid>https://celiachu.github.io/post/2025/weekly_20/</guid>
+      <guid>https://blog.lyberti.xyz/post/2025/weekly_20/</guid>
       <description>2025年第 33 周周报（总第20期），记录本周的见闻与思考</description>
       <content:encoded><![CDATA[<h2 id="-观点-时间成本">💡 观点 时间成本</h2>
 <p>近我学到了一个新的概念——柳比歇夫的时间记账法，并且实践了一周。这个方法的核心在于精确记录每一项重要事务的时间，强调通过任务本身来引导时间，而非简单的时间表流水账。以前我尝试过记录日程，内容通常是“9:00刷牙洗脸，10:00背单词”，但这样容易变成琐碎的记录。现在我转向记录“背单词 10:00 30分钟”，这种方式能帮助我更清晰地看到每个任务的投入时间。</p>
@@ -409,9 +420,9 @@
     </item>
     <item>
       <title>LifeWeekly #19 - 2025年第 32 周周报</title>
-      <link>https://celiachu.github.io/post/2025/weekly_19/</link>
+      <link>https://blog.lyberti.xyz/post/2025/weekly_19/</link>
       <pubDate>Sun, 10 Aug 2025 11:23:38 +0800</pubDate>
-      <guid>https://celiachu.github.io/post/2025/weekly_19/</guid>
+      <guid>https://blog.lyberti.xyz/post/2025/weekly_19/</guid>
       <description>2025年第 32 周周报（总第19期），精力管理</description>
       <content:encoded><![CDATA[<h1 id="精力管理而非时间管理">精力管理，而非时间管理</h1>
 <p>计划做得很好，执行却一塌糊涂。偶然了解到一种说法——<strong>精力管理</strong>。意思是，人并不能真正管理时间，而只能管理精力。<strong>别用战术上的勤奋，掩盖战略上的懒惰</strong>。阅读这本书《精力管理》。</p>
@@ -453,9 +464,9 @@
     </item>
     <item>
       <title>LifeWeekly #18 - 2025年第31周周报</title>
-      <link>https://celiachu.github.io/post/2025/weekly_18/</link>
+      <link>https://blog.lyberti.xyz/post/2025/weekly_18/</link>
       <pubDate>Sat, 02 Aug 2025 16:28:39 +0800</pubDate>
-      <guid>https://celiachu.github.io/post/2025/weekly_18/</guid>
+      <guid>https://blog.lyberti.xyz/post/2025/weekly_18/</guid>
       <description>2025年第31周周报（总第18期），记录本周的见闻与思考</description>
       <content:encoded><![CDATA[<hr>
 <h2 id="-理解">💡 理解</h2>
@@ -521,9 +532,9 @@
     </item>
     <item>
       <title>LifeWeekly #17 - 2025年第28周周报</title>
-      <link>https://celiachu.github.io/post/2025/weekly_17/</link>
+      <link>https://blog.lyberti.xyz/post/2025/weekly_17/</link>
       <pubDate>Mon, 28 Jul 2025 00:17:01 +0800</pubDate>
-      <guid>https://celiachu.github.io/post/2025/weekly_17/</guid>
+      <guid>https://blog.lyberti.xyz/post/2025/weekly_17/</guid>
       <description>2025年第28周周报（总第17期），记录本周的见闻与思考</description>
       <content:encoded><![CDATA[<h2 id="-观点">💡 观点</h2>
 <p>自由并非远方，而是停止复制别人定义的成功；人生没有必修课，只有自选的人生支线。</p>
@@ -554,9 +565,9 @@
     </item>
     <item>
       <title>从零实现一个测试框架：Hope 项目实践记录</title>
-      <link>https://celiachu.github.io/post/2025/reinventing-testing-from-scratch/</link>
+      <link>https://blog.lyberti.xyz/post/2025/reinventing-testing-from-scratch/</link>
       <pubDate>Wed, 16 Jul 2025 19:33:26 +0800</pubDate>
-      <guid>https://celiachu.github.io/post/2025/reinventing-testing-from-scratch/</guid>
+      <guid>https://blog.lyberti.xyz/post/2025/reinventing-testing-from-scratch/</guid>
       <description>一篇记录如何从零实现 JavaScript 单元测试框架 Hope 的工程实录，涵盖设计动机、模块划分、钩子机制、执行顺序、架构思考等核心内容</description>
       <content:encoded><![CDATA[<h1 id="从零实现一个测试框架hope-项目实践记录">从零实现一个测试框架：Hope 项目实践记录</h1>
 <h2 id="缘起">缘起</h2>
@@ -695,25 +706,25 @@
 <h2 id="错误处理机制">错误处理机制</h2>
 <p>框架区分两种错误：</p>
 <table>
-	<thead>
-			<tr>
-					<th>分类</th>
-					<th>说明</th>
-					<th>示例</th>
-			</tr>
-	</thead>
-	<tbody>
-			<tr>
-					<td><code>fail</code></td>
-					<td>断言失败</td>
-					<td><code>assert(false)</code></td>
-			</tr>
-			<tr>
-					<td><code>error</code></td>
-					<td>异常中断</td>
-					<td><code>throw new Error()</code></td>
-			</tr>
-	</tbody>
+  <thead>
+      <tr>
+          <th>分类</th>
+          <th>说明</th>
+          <th>示例</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>fail</code></td>
+          <td>断言失败</td>
+          <td><code>assert(false)</code></td>
+      </tr>
+      <tr>
+          <td><code>error</code></td>
+          <td>异常中断</td>
+          <td><code>throw new Error()</code></td>
+      </tr>
+  </tbody>
 </table>
 <blockquote>
 <p>runHooks 方法未处理异常，异常将由 <code>runSuite()</code> 中的 try&hellip;catch 捕获。</p>
@@ -745,9 +756,9 @@
     </item>
     <item>
       <title>LifeWeekly #16 - 2025年第09周周报</title>
-      <link>https://celiachu.github.io/post/2025/weekly_16/</link>
+      <link>https://blog.lyberti.xyz/post/2025/weekly_16/</link>
       <pubDate>Wed, 09 Jul 2025 10:10:22 +0800</pubDate>
-      <guid>https://celiachu.github.io/post/2025/weekly_16/</guid>
+      <guid>https://blog.lyberti.xyz/post/2025/weekly_16/</guid>
       <description>2025年第09周周报（总第16期），记录本周的见闻与思考</description>
       <content:encoded><![CDATA[<h2 id="01-本月摘要">01 本月摘要</h2>
 <ul>
@@ -762,35 +773,35 @@
 <p>刷到抖音跑姿矫正博主后，发现自己<strong>核心松散、胸式呼吸</strong>导致心率过快。</p>
 <h3 id="-技术要点-">▸ 技术要点 ↘</h3>
 <table>
-	<thead>
-			<tr>
-					<th>要点</th>
-					<th>旧习惯</th>
-					<th>调整动作</th>
-			</tr>
-	</thead>
-	<tbody>
-			<tr>
-					<td>落脚</td>
-					<td><strong>脚后跟</strong></td>
-					<td>足弓着地，重心落脚心</td>
-			</tr>
-			<tr>
-					<td>呼吸</td>
-					<td>胸式</td>
-					<td>腹式 + 腰腹收紧</td>
-			</tr>
-			<tr>
-					<td>步频</td>
-					<td>160 左右</td>
-					<td>180 ± 5，小碎步</td>
-			</tr>
-			<tr>
-					<td>心率</td>
-					<td>高频波动</td>
-					<td>Zone 2—130 bpm 上限</td>
-			</tr>
-	</tbody>
+  <thead>
+      <tr>
+          <th>要点</th>
+          <th>旧习惯</th>
+          <th>调整动作</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>落脚</td>
+          <td><strong>脚后跟</strong></td>
+          <td>足弓着地，重心落脚心</td>
+      </tr>
+      <tr>
+          <td>呼吸</td>
+          <td>胸式</td>
+          <td>腹式 + 腰腹收紧</td>
+      </tr>
+      <tr>
+          <td>步频</td>
+          <td>160 左右</td>
+          <td>180 ± 5，小碎步</td>
+      </tr>
+      <tr>
+          <td>心率</td>
+          <td>高频波动</td>
+          <td>Zone 2—130 bpm 上限</td>
+      </tr>
+  </tbody>
 </table>
 <blockquote>
 <p><strong>实践反馈</strong>：一周 5 次、单次 40 min，体感疲劳显著下降，呼吸节奏更均匀。<br>
@@ -852,9 +863,9 @@
     </item>
     <item>
       <title>LifeWeekly #15 - 2025年第06周周报</title>
-      <link>https://celiachu.github.io/post/2025/weekly_15/</link>
+      <link>https://blog.lyberti.xyz/post/2025/weekly_15/</link>
       <pubDate>Fri, 06 Jun 2025 18:15:27 +0800</pubDate>
-      <guid>https://celiachu.github.io/post/2025/weekly_15/</guid>
+      <guid>https://blog.lyberti.xyz/post/2025/weekly_15/</guid>
       <description>2025年第06周周报（总第15期），记录本周的见闻与思考</description>
       <content:encoded><![CDATA[<h1 id="lifeweekly-15---2025年第06周周报">LifeWeekly #15 - 2025年第06周周报</h1>
 <h2 id="决策系统">决策系统</h2>
@@ -913,9 +924,9 @@
     </item>
     <item>
       <title>LifeWeekly #14 - 2025年第30周周报</title>
-      <link>https://celiachu.github.io/post/2025/weekly_14/</link>
+      <link>https://blog.lyberti.xyz/post/2025/weekly_14/</link>
       <pubDate>Fri, 30 May 2025 18:27:32 +0800</pubDate>
-      <guid>https://celiachu.github.io/post/2025/weekly_14/</guid>
+      <guid>https://blog.lyberti.xyz/post/2025/weekly_14/</guid>
       <description>2025年第30周周报（总第14期），2025年五月总结</description>
       <content:encoded><![CDATA[<h1 id="lifeweekly-14---2025年第30周周报">LifeWeekly #14 - 2025年第30周周报</h1>
 <p>关键词：身体调节、生活规划</p>
@@ -1068,9 +1079,9 @@
     </item>
     <item>
       <title>LifeWeekly #13 - 2025年第08周周报</title>
-      <link>https://celiachu.github.io/post/2025/weekly_13/</link>
+      <link>https://blog.lyberti.xyz/post/2025/weekly_13/</link>
       <pubDate>Thu, 08 May 2025 14:00:42 +0800</pubDate>
-      <guid>https://celiachu.github.io/post/2025/weekly_13/</guid>
+      <guid>https://blog.lyberti.xyz/post/2025/weekly_13/</guid>
       <description>2025年第08周周报（总第13期），记录本周的见闻与思考</description>
       <content:encoded><![CDATA[<h2 id="lifeweekly-13---2025年第08周周报">LifeWeekly #13 - 2025年第08周周报</h2>
 <h2 id="-本周关键词">🌤️ 本周关键词</h2>
@@ -1138,9 +1149,9 @@
     </item>
     <item>
       <title>LifeWeekly #12｜三月·缓慢重启</title>
-      <link>https://celiachu.github.io/post/2025/weekly_12/</link>
+      <link>https://blog.lyberti.xyz/post/2025/weekly_12/</link>
       <pubDate>Mon, 31 Mar 2025 00:25:37 +0800</pubDate>
-      <guid>https://celiachu.github.io/post/2025/weekly_12/</guid>
+      <guid>https://blog.lyberti.xyz/post/2025/weekly_12/</guid>
       <description>三月的总结</description>
       <content:encoded><![CDATA[<h1 id="lifeweekly-12---三月缓慢重启">LifeWeekly #12 - 三月·缓慢重启</h1>
 <h2 id="-月度关键词">🌤️ 月度关键词</h2>
@@ -1311,9 +1322,9 @@
     </item>
     <item>
       <title>LifeWeekly #11 - 习惯降低决策成本</title>
-      <link>https://celiachu.github.io/post/2025/weekly_11/</link>
+      <link>https://blog.lyberti.xyz/post/2025/weekly_11/</link>
       <pubDate>Sat, 01 Mar 2025 00:25:37 +0800</pubDate>
-      <guid>https://celiachu.github.io/post/2025/weekly_11/</guid>
+      <guid>https://blog.lyberti.xyz/post/2025/weekly_11/</guid>
       <description>简单记录一下习惯的重要性</description>
       <content:encoded><![CDATA[<h1 id="lifeweekly-11---习惯降低决策成本">LifeWeekly #11 - 习惯降低决策成本</h1>
 <p>习惯降低决策成本，养成好习惯这件事好像是老生常谈的事情，但是我好像没有意识到习惯的强大，2 月份因为意识到健美好像对健康生活的改善度有限的时候，我尝试跑步，但是感觉跑步和健身虽然都是锻炼身体，但是我很难按照计划进行，健身当时我能安排出胸肩背腿五分化训练，但是跑步我好像不知道该怎么去跑，跑多久跑多远。多次和 Gpt 探讨为什么制定的计划难以执行的时候，他提到了一本书《原子习惯》，这本书我是看过了，而且我记得我第一次看的时候给了很差的评价</p>
@@ -1476,9 +1487,9 @@
     </item>
     <item>
       <title>LifeWeekly #10｜2025年第1周周报</title>
-      <link>https://celiachu.github.io/post/2025/weekly_10/</link>
+      <link>https://blog.lyberti.xyz/post/2025/weekly_10/</link>
       <pubDate>Mon, 06 Jan 2025 10:05:23 +0800</pubDate>
-      <guid>https://celiachu.github.io/post/2025/weekly_10/</guid>
+      <guid>https://blog.lyberti.xyz/post/2025/weekly_10/</guid>
       <description>2025年第1周周报（总第10期），记录本周的见闻与思考</description>
       <content:encoded><![CDATA[<h1 id="2025-年第-1-周周报总第-10-期记录本周的见闻与思考">2025 年第 1 周周报（总第 10 期），记录本周的见闻与思考</h1>
 <h2 id="本周概览">本周概览</h2>
@@ -1555,18 +1566,18 @@
     </item>
     <item>
       <title>Guestbook</title>
-      <link>https://celiachu.github.io/guestbook/</link>
+      <link>https://blog.lyberti.xyz/guestbook/</link>
       <pubDate>Fri, 03 Jan 2025 11:20:00 +0800</pubDate>
-      <guid>https://celiachu.github.io/guestbook/</guid>
+      <guid>https://blog.lyberti.xyz/guestbook/</guid>
       <description>&lt;p&gt;欢迎来到留言板！请在下方留下您的评论、问题或建议。&lt;/p&gt;</description>
       <content:encoded><![CDATA[<p>欢迎来到留言板！请在下方留下您的评论、问题或建议。</p>
 ]]></content:encoded>
     </item>
     <item>
       <title>LifeWeekly #09｜2024年度总结-云端</title>
-      <link>https://celiachu.github.io/post/2024/celiachu_weekly_9/</link>
+      <link>https://blog.lyberti.xyz/post/2024/celiachu_weekly_9/</link>
       <pubDate>Tue, 31 Dec 2024 08:30:52 +0800</pubDate>
-      <guid>https://celiachu.github.io/post/2024/celiachu_weekly_9/</guid>
+      <guid>https://blog.lyberti.xyz/post/2024/celiachu_weekly_9/</guid>
       <description>回顾2024年的生活成长、阅读、音乐、电影及认知方面的收获与感悟。</description>
       <content:encoded><![CDATA[<h2 id="引言">引言</h2>
 <p>2024 年对我来说是可能说时一个&quot;云端&quot;与&quot;现实&quot;交织的年份，何谓云端呢？就像一幅分层的画卷：底层是我们触碰的日常，而上层则是那些召唤我们向上的力量 —— 可能是一个未竟的梦想，或是一种精神上的追求。云端是一片超越日常的天地，就像在忙碌生活中偶尔抬头仰望的那片苍穹，充满着未知与可能。整个交织的过程感受很像今年健身的体验一样，既有突破时的喜悦，也有停滞时内心的迷茫。突破 PR 那瞬间的成就感就如同在 &ldquo;云端&rdquo; 捕获了一丝光亮，激励着自己继续前行。可过程也不全是坦途，也会遭遇平台期，付出努力却不见明显效果，这时的迷茫困惑，又把我拉回现实，让我重新审视自己的方法与方向。</p>
@@ -1636,9 +1647,9 @@
     </item>
     <item>
       <title>LifeWeekly #08｜健身入门小记</title>
-      <link>https://celiachu.github.io/post/2024/celiachu_weekly_8/</link>
+      <link>https://blog.lyberti.xyz/post/2024/celiachu_weekly_8/</link>
       <pubDate>Sat, 15 Jun 2024 08:30:52 +0800</pubDate>
-      <guid>https://celiachu.github.io/post/2024/celiachu_weekly_8/</guid>
+      <guid>https://blog.lyberti.xyz/post/2024/celiachu_weekly_8/</guid>
       <description>&lt;h2 id=&#34;weekly&#34;&gt;Weekly&lt;/h2&gt;
 &lt;p&gt;半年前，我决定开始健身。至今，我已经坚持每周五次的锻炼频率。虽然我的体重没有显著下降，但体脂率的减少让我确认自己已经开始走上健康的道路。手臂上的肌肉轮廓开始变得清晰，虽然腹部的脂肪仍显顽固。起初做出改变的契机，是体检时被诊断出脂肪肝的问题。对于那些之前未曾涉足健身房，而现在想要开始锻炼的朋友们，我的经历或许能提供一些启发，尽管这些见解很大程度上带有个人色彩。&lt;/p&gt;</description>
       <content:encoded><![CDATA[<h2 id="weekly">Weekly</h2>
@@ -1690,9 +1701,9 @@
     </item>
     <item>
       <title>LifeWeekly #07｜袍哥：岂曰无衣，与子同袍</title>
-      <link>https://celiachu.github.io/post/2024/celiachu_weekly_7/</link>
+      <link>https://blog.lyberti.xyz/post/2024/celiachu_weekly_7/</link>
       <pubDate>Fri, 10 May 2024 18:00:00 +0800</pubDate>
-      <guid>https://celiachu.github.io/post/2024/celiachu_weekly_7/</guid>
+      <guid>https://blog.lyberti.xyz/post/2024/celiachu_weekly_7/</guid>
       <description>&lt;h2 id=&#34;袍哥--岂曰无衣与子同袍&#34;&gt;袍哥 —— &amp;ldquo;岂曰无衣，与子同袍&amp;rdquo;&lt;/h2&gt;
 &lt;p&gt;五一回去看了一本书，是关于一本描绘川渝地区近代袍哥文化的非虚构作品《袍哥：1940 年代川西乡村的暴力与秩序》。袍哥，原名可能源自《诗经》中的&amp;quot;岂曰无衣，与子同袍&amp;quot;，早期是湖南湖北哥老会的一个别称。这个组织最初是反清复明的秘密结社，而在四川重庆地区，这个组织被称为袍哥。虽然我是四川人但是一起确实从来没听说过这个说法。
 书中通过真实的历史事件，用了化名，揭示了袍哥如何在法律的灰色地带维护自己的秩序，以及他们对社会的深远影响。&lt;/p&gt;</description>
@@ -1759,9 +1770,9 @@
     </item>
     <item>
       <title>LifeWeekly #06｜写在五一之前</title>
-      <link>https://celiachu.github.io/post/2024/celiachu_weekly_6/</link>
+      <link>https://blog.lyberti.xyz/post/2024/celiachu_weekly_6/</link>
       <pubDate>Sun, 28 Apr 2024 09:37:30 +0800</pubDate>
-      <guid>https://celiachu.github.io/post/2024/celiachu_weekly_6/</guid>
+      <guid>https://blog.lyberti.xyz/post/2024/celiachu_weekly_6/</guid>
       <description>&lt;h2 id=&#34;weekly-写在五一之前&#34;&gt;Weekly 写在五一之前&lt;/h2&gt;
 &lt;p&gt;时间过得真快，不知不觉中，小半年已经过去，周报悄然变成了月报。最初设定每周一更的时候，我以为会有源源不断的素材可以写，因为写之前脑海里总是满满当当的想法，输出欲强烈。但很快我就发现，当没有积累足够的素材时，写作的冲动也随之减弱。这也促使我更多地去阅读，尤其是在长篇著作阅读障碍时，我便转向一些如《原子习惯》、《卡片笔记》等方法论书籍。&lt;/p&gt;</description>
       <content:encoded><![CDATA[<h2 id="weekly-写在五一之前">Weekly 写在五一之前</h2>
@@ -1789,9 +1800,9 @@
     </item>
     <item>
       <title>LifeWeekly #05｜心血来潮往往会后继乏力</title>
-      <link>https://celiachu.github.io/post/2024/celiachu_weekly_5/</link>
+      <link>https://blog.lyberti.xyz/post/2024/celiachu_weekly_5/</link>
       <pubDate>Fri, 19 Apr 2024 10:05:18 +0800</pubDate>
-      <guid>https://celiachu.github.io/post/2024/celiachu_weekly_5/</guid>
+      <guid>https://blog.lyberti.xyz/post/2024/celiachu_weekly_5/</guid>
       <description>&lt;h2 id=&#34;weekly-心血来潮往往会后继乏力&#34;&gt;Weekly 心血来潮往往会后继乏力&lt;/h2&gt;
 &lt;p&gt;2024 年的第一个季度已经过去了，很庆幸我在去年年末写了一些今年的展望，这让我现在可以回顾一下。比如健身和读书，到了三月份，健身已经成为我的日常，我发现我不再是在完成任务。&lt;/p&gt;</description>
       <content:encoded><![CDATA[<h2 id="weekly-心血来潮往往会后继乏力">Weekly 心血来潮往往会后继乏力</h2>
@@ -1834,9 +1845,9 @@
     </item>
     <item>
       <title>LifeWeekly #04｜杀死内心的批评者</title>
-      <link>https://celiachu.github.io/post/2024/celiachu_weekly_4/</link>
+      <link>https://blog.lyberti.xyz/post/2024/celiachu_weekly_4/</link>
       <pubDate>Mon, 01 Apr 2024 10:04:09 +0800</pubDate>
-      <guid>https://celiachu.github.io/post/2024/celiachu_weekly_4/</guid>
+      <guid>https://blog.lyberti.xyz/post/2024/celiachu_weekly_4/</guid>
       <description>&lt;p&gt;周报第五期，按当初开刊时间计算，现在应该是第 15 期了。距离上一次发布应该是 9 周之前，年前虽然写了两篇但是感觉极度的空洞且缺乏内容，就想年后丰富一下，可是事实就是事情一旦搁置起来就想不起来了。&lt;/p&gt;</description>
       <content:encoded><![CDATA[<p>周报第五期，按当初开刊时间计算，现在应该是第 15 期了。距离上一次发布应该是 9 周之前，年前虽然写了两篇但是感觉极度的空洞且缺乏内容，就想年后丰富一下，可是事实就是事情一旦搁置起来就想不起来了。</p>
 <p><a href="https://nesslabs.com/writing-habit-loop?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=writing-habit-loop">How to Build a Better Writing Habit - Ness Labs</a></p>
@@ -1901,9 +1912,9 @@
     </item>
     <item>
       <title>LifeWeekly #03｜2023年度总结</title>
-      <link>https://celiachu.github.io/post/2024/celiachu_weekly_3/</link>
+      <link>https://blog.lyberti.xyz/post/2024/celiachu_weekly_3/</link>
       <pubDate>Tue, 02 Jan 2024 22:00:00 +0800</pubDate>
-      <guid>https://celiachu.github.io/post/2024/celiachu_weekly_3/</guid>
+      <guid>https://blog.lyberti.xyz/post/2024/celiachu_weekly_3/</guid>
       <description>没有记录的项目和没有记录的人生一样，都会越来越模糊直至忘记。</description>
       <content:encoded><![CDATA[<p>这周是 2023 年的最后一周 ，我在这里回顾一下我的 2023。</p>
 <p>年度总结这个东西我很早就想写了，记得去年年底的时候想看看 2022 干了些啥，零零散散的笔记，屈指可数的朋友圈，我发现我发现找不到我的痕迹，就是我明明已经过了 365 个日子，但是我就好像抓不到一样，像沙子一样都从手中的缝隙跑掉了。</p>
@@ -2023,9 +2034,9 @@
     </item>
     <item>
       <title>LifeWeekly #02｜工具困境</title>
-      <link>https://celiachu.github.io/post/2023/celiachu_weekly_2/</link>
+      <link>https://blog.lyberti.xyz/post/2023/celiachu_weekly_2/</link>
       <pubDate>Mon, 25 Dec 2023 22:25:38 +0800</pubDate>
-      <guid>https://celiachu.github.io/post/2023/celiachu_weekly_2/</guid>
+      <guid>https://blog.lyberti.xyz/post/2023/celiachu_weekly_2/</guid>
       <description>&lt;p&gt;上一周写了仓鼠收集癖，这一期继续写下我遇到的工具困境。&lt;/p&gt;
 &lt;p&gt;在众多领域，涌现出许多成熟的工具，其中折腾的最厉害的莫过于笔记软件&lt;/p&gt;
 &lt;p&gt;从记账到博客，再到日常生活中鼠标、键盘、电脑等外设的挑选，我总是在不断折腾。&lt;/p&gt;</description>
@@ -2104,9 +2115,9 @@
     </item>
     <item>
       <title>LifeWeekly #01｜收藏夹谬误</title>
-      <link>https://celiachu.github.io/post/2023/celiachu_weekly_1/</link>
+      <link>https://blog.lyberti.xyz/post/2023/celiachu_weekly_1/</link>
       <pubDate>Fri, 15 Dec 2023 08:25:38 +0800</pubDate>
-      <guid>https://celiachu.github.io/post/2023/celiachu_weekly_1/</guid>
+      <guid>https://blog.lyberti.xyz/post/2023/celiachu_weekly_1/</guid>
       <description>&lt;p&gt;&lt;img alt=&#34;cover&#34; loading=&#34;lazy&#34; src=&#34;https://s2.loli.net/2023/12/15/T4tdj7pqQlxIwfu.jpg&#34;&gt;&lt;/p&gt;
 &lt;h2 id=&#34;why-为什么写周刊&#34;&gt;Why 为什么写周刊&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://weekly.ursb.me/posts/weekly-1/&#34;&gt;WJ.1: 开刊，为什么写周刊 (ursb.me)&lt;/a&gt;&lt;/p&gt;
@@ -2291,79 +2302,10 @@ GitHub v1.5.0
 ]]></content:encoded>
     </item>
     <item>
-      <title>关于我</title>
-      <link>https://celiachu.github.io/about_me/</link>
-      <pubDate>Sun, 14 May 2023 12:32:00 -0700</pubDate>
-      <guid>https://celiachu.github.io/about_me/</guid>
-      <description>&lt;h2 id=&#34;自我认知&#34;&gt;&lt;span class=&#34;section-num&#34;&gt;0x0&lt;/span&gt; 自我认知&lt;/h2&gt;
-&lt;p&gt;希望成为个有趣的人, work hard and be nice to people.&lt;/p&gt;
-&lt;h2 id=&#34;主业&#34;&gt;&lt;span class=&#34;section-num&#34;&gt;0x1&lt;/span&gt; 主业&lt;/h2&gt;
-&lt;p&gt;Ramsay 是位软件工程师，以写程序为业, 曾经就职于蚂蚁金服，微信，现供职于AWS, 详见&lt;a href=&#34;https://www.linkedin.com/in/ramsayleung/&#34;&gt;Linkedin&lt;/a&gt;&lt;br/&gt;&lt;/p&gt;
-&lt;p&gt;推崇开源与动手精神，使用 Emacs 与 Linux 多年，喜欢动手折腾。 &lt;br/&gt;&lt;/p&gt;</description>
-      <content:encoded><![CDATA[<h2 id="自我认知"><span class="section-num">0x0</span> 自我认知</h2>
-<p>希望成为个有趣的人, work hard and be nice to people.</p>
-<h2 id="主业"><span class="section-num">0x1</span> 主业</h2>
-<p>Ramsay 是位软件工程师，以写程序为业, 曾经就职于蚂蚁金服，微信，现供职于AWS, 详见<a href="https://www.linkedin.com/in/ramsayleung/">Linkedin</a><br/></p>
-<p>推崇开源与动手精神，使用 Emacs 与 Linux 多年，喜欢动手折腾。 <br/></p>
-<p>写过 C++, Java, Rust, Kotlin, Scala, Python, Javascript/Typescript这几种语言的生产代码，目前在<a href="https://aws.amazon.com/s3/">AWS S3</a> 写Rust和Java养活自己，偶尔用<a href="https://github.com/ramsayleung/emacs.d">EmacsLisp</a> 为自己的工作流写小工具，喜欢用 Python 做自动化，使用 Ruby on Rails 写 Web <br/></p>
-<p>在职业生涯，作为核心开发深度参与开发&amp;设计的产品:</p>
-<ul>
-<li><a href="https://pay.weixin.qq.com/doc/v3/merchant/4012161105">微信支付委托代扣</a></li>
-<li>Founding Engineer @ <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingMetadata.html">AWS S3 Metadata</a></li>
-</ul>
-<h2 id="写作"><span class="section-num">0x2</span> 写作</h2>
-<p>从16年开始在博客上写博文，期间经历过多次迁移。 <br/></p>
-<ul>
-<li>2016-2017: 基于 <a href="https://github.com/emacsorphanage/org-page">org-page</a> 生成的 <a href="https://github.com/ramsayleung/samrayleung.github.io">github.io博客</a></li>
-<li>2017-2021: 基于 Rust 自建的<a href="https://github.com/ramsayleung/blog">博客系统</a></li>
-<li>2021-至今: 基于 <a href="https://ox-hugo.scripter.co/">ox-hugo</a> 生成的 <a href="https://github.com/ramsayleung/ramsayleung.github.io">github.io博客</a>, 即<a href="https://ramsayleung.github.io/zh/">本博客</a></li>
-</ul>
-<p>博客还有一个对应的英文版本，名为「In pursuit of Simplicity」，主要是记录一些英文写作与感悟的平台。 <br/></p>
-<p>关于为什么会有写博客的想法，可以看下我在 2017 年写的博文：<a href="post/2017/blog/">写博客的动机</a> <br/></p>
-<blockquote>
-<p>Simple is Beautiful <br/></p>
-</blockquote>
-<p>非纯技术文章大多会同步发布到公众号「宫孙说」上： <br/></p>
-<p>
-<figure>
-    
-    
-    <input type="checkbox" id="zoomCheck-69a22" hidden>
-    <label for="zoomCheck-69a22">
-    
-    
-    <img class="zoomCheck" loading="lazy" src="/ox-hugo/mp_qr_code.jpg"/> 
-    
-    
-    </label>
-</figure>
- <br/></p>
-<h2 id="开源"><span class="section-num">0x3</span> 开源</h2>
-<p>在 <a href="https://github.com/ramsayleung">Github</a> 上有若干个开源项目，但目前主要在维护:</p>
-<ul>
-<li><a href="https://github.com/ramsayleung/rspotify">RSpotify</a>: 使用 Rust 语言编写的 Spotify SDK，目前是使用最广泛的Spotify Rust SDK</li>
-<li><a href="https://github.com/ramsayleung/bayes_spam_sniper">bayes_spam_sniper</a>: 自学习的Telegram智能广告拦截机器人
-<br/></li>
-</ul>
-<p>在<a href="https://stackoverflow.com/users/5738112/ramsay">Stackoverflow</a> 上也会帮忙解答其他开发者的问题，刷刷存在感。 <br/></p>
-<h2 id="交流"><span class="section-num">0x4</span> 交流</h2>
-<p>Ramsay 喜读书，电影，历史；亦爱生活，料理；闲暇时常涂鸦写作，抒发感想。 <br/></p>
-<blockquote>
-<p>绿蚁新醅酒，红泥小火炉。 <br/></p>
-<p>晚来天欲雪，能饮一杯无？ <br/></p>
-</blockquote>
-<p>有想法交流的朋友可以给我发邮件: ramsayleung+blog[AT]gmail.com <br/></p>
-<h2 id="友链"><span class="section-num">0x5</span> 友链</h2>
-<ul>
-<li><a href="https://blog.asyncx.top">AsyncX: 🌌 Per Aspera Ad Astra</a></li>
-</ul>
-]]></content:encoded>
-    </item>
-    <item>
       <title>Art</title>
-      <link>https://celiachu.github.io/art/</link>
+      <link>https://blog.lyberti.xyz/art/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://celiachu.github.io/art/</guid>
+      <guid>https://blog.lyberti.xyz/art/</guid>
       <description></description>
     </item>
   </channel>
